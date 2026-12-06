@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saleh Remah — UI/UX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm, product-minded — a designer showing shipped-looking work
+   IDEA: a phone stand / product shelf — the work is held up like objects, not thumbnails
+   PICTURE: a fan of real Wadi screens in device frames, floating over a deep field
+   COLOUR and TYPE: deep ink-green field, bone paper bands, one orange accent; Inter Tight + Inter
+   LAYOUT: full-bleed bands; hero, featured case study, work list, services, about, contact */
+:root{color-scheme:light dark;--ink:#0E1A17;--deep:#0E1A17;--bone:light-dark(#F4F1EA,#121a18);--paper:light-dark(#FFFFFF,#18221f);--text:light-dark(#0E1A17,#EDEAE3);--soft:light-dark(#55615d,#a7b2ad);--line:light-dark(#dcd6ca,#2a3632);--acc:#F28A3C;--teal:#0B7A6B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bone);color:var(--text);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:40px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn.fill{background:var(--acc);border-color:var(--acc);color:#1b0f05}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(10px);color:#EDEAE3}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.brand{font:700 19px "Inter Tight",Inter,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.nav{display:flex;gap:26px;font-weight:500;font-size:15px}.nav a{text-decoration:none;opacity:.8}.nav a:hover{opacity:1}
+.top .btn{min-height:40px;padding:8px 18px;font-size:14px}
+@media(max-width:700px){.nav{display:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home"><i></i>Saleh Remah</a>
+  <nav class="nav"><a href="#work">Work</a><a href="#services">What I do</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="https://www.behance.net/salehremah">Behance ↗</a>
+</div></header>
+
+<style>
+.hero{background:var(--deep);color:#EDEAE3;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(44px,6vw,84px);font-weight:800}
+.hero h1 span{color:var(--acc)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#b9c4bf;max-width:30em;margin:22px 0 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.glow{position:absolute;width:720px;height:720px;right:-160px;top:-120px;border-radius:50%;background:radial-gradient(circle,#0B7A6B 0%,transparent 62%);opacity:.55;pointer-events:none}
+.stand{position:relative;height:clamp(420px,46vw,600px)}
+.dev{position:absolute;width:clamp(150px,15vw,214px);aspect-ratio:375/812;border-radius:34px;background:#070b0a;padding:7px;box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
+.dev img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:27px;display:block}
+.stand .d1{left:4%;top:12%;transform:rotate(-9deg);animation:float 7s ease-in-out infinite}
+.stand .d2{left:34%;top:2%;z-index:2;width:clamp(170px,17vw,240px);animation:float 7s ease-in-out -2s infinite}
+.stand .d3{left:66%;top:14%;transform:rotate(8deg);animation:float 7s ease-in-out -4s infinite}
+@keyframes float{50%{translate:0 -12px}}
+.tag{position:absolute;z-index:3;background:#fff;color:#0E1A17;font-weight:600;font-size:14px;padding:9px 16px;border-radius:30px;box-shadow:0 14px 30px rgba(0,0,0,.3);white-space:nowrap}
+.tag b{color:var(--teal)}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
+.facts div{font-size:14px;color:#9fb0aa}.facts strong{display:block;font:700 28px "Inter Tight",Inter,sans-serif;color:#EDEAE3}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stand{height:440px;max-width:520px;width:100%;margin:0 auto}}
+</style>
+<section class="hero" id="home">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <h1>I design apps people <span>enjoy using.</span></h1>
+      <p>I'm Saleh Remah, a UI/UX designer in Egypt. I take an idea from flows and wireframes to a polished, prototyped product, with a design system behind every screen.</p>
+      <div class="ctas"><a class="btn fill" href="#work">See my work</a><a class="btn" href="#contact">Let's talk</a></div>
+      <div class="facts" id="facts"></div>
+    </div>
+    <div class="stand" aria-label="Screens from the Wadi app">
+      <div class="dev d1"><img src="img/wadi-welcome.jpg" alt="Wadi onboarding screen"></div>
+      <div class="dev d2"><img src="img/wadi-home.jpg" alt="Wadi home screen"></div>
+      <div class="dev d3"><img src="img/wadi-product.jpg" alt="Wadi product page"></div>
+      <span class="tag" style="left:2%;bottom:14%">Checkout in <b>3 steps</b></span>
+      <span class="tag" style="right:0;bottom:4%">27 linked screens</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.band{padding:clamp(56px,8vw,110px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
+.head p{color:var(--soft);max-width:34em;margin:10px 0 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:8px 18px;border-radius:30px;border:1.5px solid var(--line);background:var(--paper);color:var(--text);font:600 15px Inter;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--text);color:var(--bone);border-color:var(--text)}
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:28px;overflow:hidden;color:#fff;margin-bottom:28px}
+.feat .shelf{position:relative;min-height:460px;display:flex;align-items:center;justify-content:center;gap:14px;padding:40px 20px;background:rgba(0,0,0,.12)}
+.feat .shelf .dev{position:relative;width:clamp(110px,11vw,150px);border-radius:24px;padding:5px}.feat .shelf .dev img{border-radius:20px}
+.feat .shelf .dev:nth-child(odd){transform:translateY(26px)}
+.feat .txt{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.kind{font-size:14px;font-weight:600;opacity:.8}
+.feat h3{font-size:clamp(34px,4vw,48px);font-weight:800}
+.feat .sub{font-size:20px;font-weight:500;margin-top:-6px;opacity:.9}
+.feat .txt p{margin:0;opacity:.88}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:20px;background:rgba(255,255,255,.16)}
+.feat .btn{align-self:flex-start;background:#fff;color:#0E1A17;border-color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card{background:var(--paper);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(14,26,23,.14)}
+.card .pic{aspect-ratio:16/10;overflow:hidden;position:relative}
+.card .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.card:hover .pic img{transform:scale(1.04)}
+.card .ph{position:absolute;inset:0;display:grid;place-items:center;padding:30px;color:#fff;font:800 clamp(26px,3vw,40px)/1.05 "Inter Tight",Inter,sans-serif;text-align:center}
+.card .body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .kind{color:var(--soft);opacity:1;display:flex;justify-content:space-between;gap:10px}
+.card h3{font-size:26px;font-weight:700}
+.card p{margin:0;color:var(--soft);font-size:16px}
+.card .credit{font-size:14px;color:var(--soft)}
+.card .go{margin-top:auto;padding-top:10px;font-weight:600;color:var(--teal)}
+.new{display:inline-block;margin-left:8px;font-size:12px;font-weight:700;background:var(--acc);color:#1b0f05;padding:3px 9px;border-radius:12px;vertical-align:middle}
+.empty{padding:40px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:24px}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.feat .shelf{min-height:360px}.grid{grid-template-columns:1fr}}
+@media(max-width:520px){.feat .shelf .dev:nth-child(n+4){display:none}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <div class="head">
+    <div><h2>Selected work</h2><p>Every project here is published on my Behance. New ones are added here automatically within a few hours.</p></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  </div>
+  <div id="featured"></div>
+  <div class="grid" id="grid"><div class="empty">Loading projects…</div></div>
+</div></section>
+
+<style>
+.svc{background:var(--paper);border-block:1px solid var(--line)}
+.svc .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.svc article{padding:30px;border-radius:22px;background:var(--bone)}
+.svc .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--teal);margin-bottom:20px}
+.svc h3{font-size:24px;margin-bottom:10px}
+.svc p{margin:0;color:var(--soft)}
+.steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.steps span{padding:10px 18px;border-radius:30px;border:1.5px solid var(--line);font-weight:600;font-size:15px}
+.steps span::after{content:"→";margin-left:12px;color:var(--acc)}.steps span:last-child::after{content:none}
+@media(max-width:860px){.svc .cols{grid-template-columns:1fr}}
+</style>
+<section class="band svc" id="services"><div class="wrap">
+  <div class="head"><div><h2>What I do</h2><p>From the first question to a prototype you can tap through.</p></div></div>
+  <div class="cols">
+    <article><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6.5 8l4 8M17.5 8l-4 8"/></svg></div><h3>UX &amp; flows</h3><p>Personas, user flows and edge cases, so every screen has a reason and no path ends in a dead end.</p></article>
+    <article><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="4"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div><h3>UI &amp; design systems</h3><p>Clean, consistent interfaces built on components with variants for every state: default, pressed, selected.</p></article>
+    <article><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l13 9-6 1.5L10 20z"/></svg></div><h3>Prototypes &amp; motion</h3><p>Linked Figma prototypes and motion that show how it feels, not only how it looks.</p></article>
+  </div>
+  <div class="steps" aria-label="How I work"><span>Research</span><span>Flows</span><span>Wireframes</span><span>UI &amp; components</span><span>Prototype</span><span>Case study</span></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.about h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
+.about p{margin:0 0 16px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.tools span{padding:10px 16px;border-radius:14px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <h2>Hi, I'm Saleh.</h2>
+  <div>
+    <p>I'm a UI/UX designer based in Egypt. I started in graphic design, making ads and visuals, and moved into product design because I love solving how things work, not only how they look.</p>
+    <p>Today I design mobile apps and websites end to end: research and flows, UI and components, then a prototype and a clear case study that explains every decision.</p>
+    <div class="tools"><span>Figma</span><span>Photoshop</span><span>Prototyping</span><span>Design systems</span></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--deep);color:#EDEAE3;text-align:center}
+.contact h2{font-size:clamp(40px,6vw,76px);font-weight:800;max-width:14ch;margin:0 auto}
+.contact h2 span{color:var(--acc)}
+.contact p{color:#b9c4bf;margin:20px auto 34px;max-width:32em}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.links .btn:not(.fill){color:#EDEAE3}
+footer{background:var(--deep);color:#7f8f89;font-size:14px;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Have an app in mind? <span>Let's build it.</span></h2>
+  <p>I'm open to freelance projects and full-time UI/UX roles. Send me a message on any of these.</p>
+  <div class="links">
+    <a class="btn fill" href="https://www.behance.net/salehremah">Behance ↗</a>
+    <a class="btn" href="https://www.instagram.com/saleh_remah10/">Instagram ↗</a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr"></span> Saleh Remah</span><span id="updated"></span></div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\/(www\.)?behance\.net\//.test(u||'')?u:'https://www.behance.net/salehremah';
+const safeImg=u=>/^img\/[\w.-]+\.(jpe?g|png|webp|gif)$/i.test(u||'')?u:'';
+const safeCol=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#0B7A6B';
+document.getElementById('yr').textContent=new Date().getFullYear();
+let all=[],filter='All';
+const groupOf=p=>/graphic|advert|brand|poster|print/i.test((p.kind||'')+' '+(p.tags||[]).join(' '))&&!/ui|ux|app|web/i.test(p.kind||'')?'Graphic design':'UI/UX';
+const isNew=p=>{const d=new Date(p.date+'T00:00:00');return !isNaN(d)&&(Date.now()-d)/864e5<21};
+
+function featured(p){
+  const sc=(p.screens||[]).map(safeImg).filter(Boolean);
+  return `<article class="feat" style="background:${safeCol(p.color)}">
+    <div class="shelf">${sc.map(s=>`<div class="dev"><img src="${s}" alt="" loading="lazy"></div>`).join('')}</div>
+    <div class="txt">
+      <div class="kind">${esc(p.kind)} · ${esc(p.year)}${isNew(p)?'<span class="new">New</span>':''}</div>
+      <h3>${esc(p.title)}</h3><div class="sub">${esc(p.subtitle)}</div>
+      <p>${esc(p.summary)}</p>
+      <div class="chips">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+      <a class="btn" href="${esc(safeUrl(p.url))}">Read the case study ↗</a>
+    </div></article>`;
+}
+function card(p){
+  const img=safeImg(p.image);
+  const pic=img?`<img src="${img}" alt="${esc(p.title)}" loading="lazy">`:`<div class="ph" style="background:linear-gradient(135deg,${safeCol(p.color)},#0E1A17)">${esc(p.title)}</div>`;
+  return `<a class="card" href="${esc(safeUrl(p.url))}">
+    <div class="pic">${pic}</div>
+    <div class="body">
+      <div class="kind"><span>${esc(p.kind)}${isNew(p)?'<span class="new">New</span>':''}</span><span>${esc(p.year)}</span></div>
+      <h3>${esc(p.title)}</h3>
+      ${p.subtitle?`<p><strong>${esc(p.subtitle)}</strong></p>`:''}
+      ${p.summary?`<p>${esc(p.summary)}</p>`:''}
+      ${p.credits?`<div class="credit">${esc(p.credits)}</div>`:''}
+      <span class="go">View on Behance ↗</span>
+    </div></a>`;
+}
+function render(){
+  const list=all.filter(p=>filter==='All'||groupOf(p)===filter);
+  const f=list.find(p=>p.featured&&(p.screens||[]).length);
+  document.getElementById('featured').innerHTML=f?featured(f):'';
+  const rest=list.filter(p=>p!==f);
+  document.getElementById('grid').innerHTML=rest.length?rest.map(card).join(''):(f?'':'<div class="empty">No projects in this group yet.</div>');
+  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
+}
+function setup(){
+  all.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  const groups=['All',...new Set(all.map(groupOf))];
+  const fl=document.getElementById('filters');
+  fl.innerHTML=groups.map(g=>`<button type="button" data-f="${esc(g)}">${esc(g)}</button>`).join('');
+  fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;render()});
+  const ui=all.filter(p=>groupOf(p)==='UI/UX').length;
+  document.getElementById('facts').innerHTML=`<div><strong>${all.length}</strong>projects on Behance</div><div><strong>${ui}</strong>UI/UX case studies</div><div><strong>Figma</strong>design &amp; prototypes</div>`;
+  const last=all[0]&&new Date(all[0].date+'T00:00:00');
+  if(last&&!isNaN(last))document.getElementById('updated').textContent='Latest project: '+last.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  render();
+}
+fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{all=Array.isArray(d)?d:[];setup()}).catch(()=>{document.getElementById('grid').innerHTML='<div class="empty">Projects could not load. See them all on <a href="https://www.behance.net/salehremah">Behance</a>.</div>'});
+}
+</script>
+</body>
+</html>
