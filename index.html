@@ -323,5 +323,6 @@ function setup(){
 fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{all=Array.isArray(d)?d:[];setup()}).catch(()=>{document.getElementById('grid').innerHTML='<div class="empty">Projects could not load. See them all on <a href="https://www.behance.net/salehremah">Behance</a>.</div>'});
 }
 </script>
+<script data-goatcounter="https://salehremah.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
