@@ -57,7 +57,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] strong{font-fam
 <header class="top"><div class="wrap">
   <a class="brand" href="#home"><i></i>Saleh Remah</a>
   <nav class="nav"><a href="#work" data-i18n="nWork">Work</a><a href="#services" data-i18n="nDo">What I do</a><a href="#about" data-i18n="nAbout">About</a><a href="#contact" data-i18n="nContact">Contact</a></nav>
-  <div class="tr"><button class="lang" id="lang" type="button" lang="ar" aria-label="عرض الموقع بالعربي">عربي</button><a class="btn cvb" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-i18n="cv">CV ↓</a><a class="btn hide-s" href="https://www.behance.net/salehremah">Behance ↗</a></div>
+  <div class="tr"><button class="lang" id="lang" type="button" lang="ar" data-goatcounter-click="language-toggle" data-goatcounter-title="Language toggle" aria-label="عرض الموقع بالعربي">عربي</button><a class="btn cvb" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-header" data-goatcounter-title="Download CV (header)" data-i18n="cv">CV ↓</a><a class="btn hide-s" href="https://www.behance.net/salehremah" data-goatcounter-click="behance-header" data-goatcounter-title="Behance (header)">Behance ↗</a></div>
 </div></header>
 
 <style>
@@ -91,7 +91,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] strong{font-fam
     <div>
       <h1 data-i18n="h1">I design apps &amp; websites people <span>enjoy using.</span></h1>
       <p data-i18n="heroP">I'm Saleh Remah, a UI/UX designer in Egypt. I take an idea from flows and wireframes to a polished, prototyped product, with a design system behind every screen.</p>
-      <div class="ctas"><a class="btn fill" href="#work" data-i18n="seeWork">See my work</a><a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-i18n="dlCv">Download CV ↓</a></div>
+      <div class="ctas"><a class="btn fill" href="#work" data-i18n="seeWork">See my work</a><a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-hero" data-goatcounter-title="Download CV (hero)" data-i18n="dlCv">Download CV ↓</a></div>
       <div class="facts"><div data-i18n="f1"><strong>27</strong>linked app screens</div><div data-i18n="f2"><strong>AR + EN</strong>RTL &amp; LTR interfaces</div><div data-i18n="f3"><strong>Figma</strong>design systems &amp; prototypes</div></div>
     </div>
     <div class="stand" aria-label="Screens from the RAWY website and the Wadi app">
@@ -189,17 +189,18 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] strong{font-fam
 .about p{margin:0 0 16px}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .tools span{padding:10px 16px;border-radius:14px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px}
-.me{margin-top:28px;display:flex;gap:20px;align-items:flex-start;padding:24px;border-radius:24px;background:var(--paper);border:1px solid var(--line)}
-.av{flex:none;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;font:800 26px "Inter Tight",Inter,sans-serif;box-shadow:0 0 0 4px var(--bone),0 0 0 6px var(--acc)}
+.me{margin-top:28px;display:flex;gap:22px;align-items:center;padding:24px;border-radius:24px;background:var(--paper);border:1px solid var(--line)}
+.me .ph{flex:none;width:150px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;box-shadow:0 14px 30px rgba(14,26,23,.25)}
 .me dl{margin:0;display:grid;gap:10px;font-size:15px}
 .me dt{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
 .me dd{margin:0;font-weight:600}
 .about .wrap{padding-block:0}
 @media(max-width:860px){.about .wrap{grid-template-columns:1fr;gap:20px}}
+@media(max-width:420px){.me{flex-direction:column;align-items:flex-start}.me .ph{width:100%;max-width:260px}}
 </style>
 <section class="band about" id="about"><div class="wrap">
   <div><h2 data-i18n="abH">Hi, I'm Saleh.</h2>
-    <div class="me"><div class="av" aria-hidden="true">SR</div><dl data-i18n="me">
+    <div class="me"><img class="ph" src="img/saleh.jpg" alt="Saleh Remah" width="480" height="600" loading="lazy"><dl data-i18n="me">
       <div><dt>Based in</dt><dd>Mansoura, Egypt</dd></div>
       <div><dt>Education</dt><dd>Mansoura University</dd></div>
       <div><dt>Open to</dt><dd>Full-time · Freelance · Remote</dd></div>
@@ -227,12 +228,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <h2 data-i18n="cH">Have an app in mind? <span>Let's build it.</span></h2>
   <p data-i18n="cP">I'm open to full-time UI/UX roles and freelance projects. Email me and I'll reply within a day.</p>
   <div class="links">
-    <a class="btn fill" href="mailto:salehremah7@gmail.com?subject=Hello%20Saleh" data-i18n="cEmail">Email me</a>
-    <a class="btn" href="https://wa.me/201121763639">WhatsApp ↗</a>
-    <a class="btn" href="https://www.linkedin.com/in/saleh-remah-486292341/">LinkedIn ↗</a>
-    <a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-i18n="dlCv">Download CV ↓</a>
+    <a class="btn fill" href="mailto:salehremah7@gmail.com?subject=Hello%20Saleh" data-goatcounter-click="contact-email" data-goatcounter-title="Email button" data-i18n="cEmail">Email me</a>
+    <a class="btn" href="https://wa.me/201121763639" data-goatcounter-click="contact-whatsapp" data-goatcounter-title="WhatsApp">WhatsApp ↗</a>
+    <a class="btn" href="https://www.linkedin.com/in/saleh-remah-486292341/" data-goatcounter-click="contact-linkedin" data-goatcounter-title="LinkedIn">LinkedIn ↗</a>
+    <a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-contact" data-goatcounter-title="Download CV (contact)" data-i18n="dlCv">Download CV ↓</a>
   </div>
-  <p class="mail"><a href="mailto:salehremah7@gmail.com">salehremah7@gmail.com</a> · <a href="https://www.behance.net/salehremah">Behance</a> · <a href="https://www.instagram.com/saleh_remah10/">Instagram</a></p>
+  <p class="mail"><a href="mailto:salehremah7@gmail.com" data-goatcounter-click="contact-email-text" data-goatcounter-title="Email address link">salehremah7@gmail.com</a> · <a href="https://www.behance.net/salehremah" data-goatcounter-click="behance-contact" data-goatcounter-title="Behance (contact)">Behance</a> · <a href="https://www.instagram.com/saleh_remah10/" data-goatcounter-click="instagram" data-goatcounter-title="Instagram">Instagram</a></p>
 </div></section>
 <footer><div class="wrap"><span>© <span id="yr"></span> Saleh Remah</span><span id="updated"></span></div></footer>
 
@@ -272,13 +273,13 @@ function featured(p){p=L(p);
       <h3>${esc(p.title)}</h3><div class="sub">${esc(p.subtitle)}</div>
       <p>${esc(p.summary)}</p>
       <div class="chips">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-      <a class="btn" href="${esc(safeUrl(p.url))}">${T('case')}</a>
+      <a class="btn" href="${esc(safeUrl(p.url))}" data-goatcounter-click="case-study-${esc(p.id)}" data-goatcounter-title="Case study: ${esc(p.title)}">${T('case')}</a>
     </div></article>`;
 }
 function card(p){p=L(p);
   const img=safeImg(p.image);
   const pic=img?`<img src="${img}" alt="${esc(p.title)}" loading="lazy">`:`<div class="ph" style="background:linear-gradient(135deg,${safeCol(p.color)},#0E1A17)">${esc(p.title)}</div>`;
-  return `<a class="card" href="${esc(safeUrl(p.url))}">
+  return `<a class="card" href="${esc(safeUrl(p.url))}" data-goatcounter-click="project-${esc(p.id)}" data-goatcounter-title="Project: ${esc(p.title)}">
     <div class="pic">${pic}</div>
     <div class="body">
       <div class="kind"><span>${esc(p.kind)}${isNew(p)?'<span class="new">New</span>':''}</span><span>${esc(p.year)}</span></div>
@@ -296,6 +297,7 @@ function render(){
   const rest=list.filter(p=>!fs.includes(p)).sort((a,b)=>(groupOf(a)==='UI/UX'?0:1)-(groupOf(b)==='UI/UX'?0:1));
   document.getElementById('grid').innerHTML=rest.length?rest.map(card).join(''):(fs.length?'':'<div class="empty">'+T('none')+'</div>');
   document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
+  try{window.goatcounter&&window.goatcounter.bind_events&&window.goatcounter.bind_events()}catch(e){}
 }
 function drawFilters(){const fl=document.getElementById('filters');fl.innerHTML=(window.__groups||[]).map(g=>`<button type="button" data-f="${esc(g)}">${esc(GL(g))}</button>`).join('');document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));}
 function drawUpdated(){const last=window.__last;if(last&&!isNaN(last))document.getElementById('updated').textContent=T('latest')+last.toLocaleDateString(lang==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric'});}
