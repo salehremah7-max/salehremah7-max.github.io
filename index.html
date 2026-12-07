@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saleh Remah — UI/UX</title>
-<meta name="description" content="Saleh Remah, UI/UX designer in Egypt. Mobile apps and websites from flows to polished, prototyped products. Case studies: Wadi, Furniture app and more.">
+<meta name="description" content="Saleh Remah, UI/UX designer in Egypt. Mobile apps and websites from flows to polished, prototyped products. Case studies: RAWY, Wadi, Furniture app and more.">
 <link rel="canonical" href="https://salehremah7-max.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salehremah7-max.github.io/">
@@ -57,7 +57,7 @@ a{color:inherit}
 <style>
 .hero{background:var(--deep);color:#EDEAE3;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(40px,6vw,80px)}
-.hero h1{font-size:clamp(44px,6vw,84px);font-weight:800}
+.hero h1{font-size:clamp(40px,4.6vw,68px);font-weight:800}
 .hero h1 span{color:var(--acc)}
 .hero p{font-size:clamp(17px,1.6vw,20px);color:#b9c4bf;max-width:30em;margin:22px 0 30px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
@@ -65,31 +65,34 @@ a{color:inherit}
 .stand{position:relative;height:clamp(420px,46vw,600px)}
 .dev{position:absolute;width:clamp(150px,15vw,214px);aspect-ratio:375/812;border-radius:34px;background:#070b0a;padding:7px;box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
 .dev img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:27px;display:block}
-.stand .d1{left:4%;top:12%;transform:rotate(-9deg);animation:float 7s ease-in-out infinite}
-.stand .d2{left:34%;top:2%;z-index:2;width:clamp(170px,17vw,240px);animation:float 7s ease-in-out -2s infinite}
-.stand .d3{left:66%;top:14%;transform:rotate(8deg);animation:float 7s ease-in-out -4s infinite}
+.brw{border-radius:16px;overflow:hidden;background:#070b0a;box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
+.bb{height:26px;display:flex;align-items:center;gap:6px;padding-left:12px;background:#1d2623}.bb i{width:9px;height:9px;border-radius:50%;background:#E5594F}.bb i+i{background:#E9B53F}.bb i+i+i{background:#5DBB63}
+.brw video,.brw>img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.stand .hb{position:absolute;left:0;top:6%;width:78%;transform:rotate(-3deg);animation:float 8s ease-in-out infinite}
+.stand .d2{left:56%;top:26%;z-index:2;width:clamp(140px,14vw,200px);animation:float 7s ease-in-out -2s infinite}
+.stand .d3{left:78%;top:34%;transform:rotate(7deg);width:clamp(120px,12vw,170px);animation:float 7s ease-in-out -4s infinite}
 @keyframes float{50%{translate:0 -12px}}
 .tag{position:absolute;z-index:3;background:#fff;color:#0E1A17;font-weight:600;font-size:14px;padding:9px 16px;border-radius:30px;box-shadow:0 14px 30px rgba(0,0,0,.3);white-space:nowrap}
 .tag b{color:var(--teal)}
 .facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
 .facts div{font-size:14px;color:#9fb0aa}.facts strong{display:block;font:700 28px "Inter Tight",Inter,sans-serif;color:#EDEAE3}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stand{height:440px;max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stand{height:400px;max-width:520px;width:100%;margin:0 auto}.stand .hb{width:92%}.stand .d3{display:none}.stand .d2{left:auto;right:2%}}
 </style>
 <section class="hero" id="home">
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <h1>I design apps people <span>enjoy using.</span></h1>
+      <h1>I design apps &amp; websites people <span>enjoy using.</span></h1>
       <p>I'm Saleh Remah, a UI/UX designer in Egypt. I take an idea from flows and wireframes to a polished, prototyped product, with a design system behind every screen.</p>
       <div class="ctas"><a class="btn fill" href="#work">See my work</a><a class="btn" href="#contact">Let's talk</a></div>
       <div class="facts" id="facts"></div>
     </div>
-    <div class="stand" aria-label="Screens from the Wadi app">
-      <div class="dev d1"><img src="img/wadi-welcome.jpg" alt="Wadi onboarding screen"></div>
+    <div class="stand" aria-label="Screens from the RAWY website and the Wadi app">
+      <div class="brw hb"><div class="bb"><i></i><i></i><i></i></div><video src="img/rawy-hero.mp4" poster="img/rawy-hero.jpg" autoplay muted loop playsinline aria-label="RAWY website hero slider"></video></div>
       <div class="dev d2"><img src="img/wadi-home.jpg" alt="Wadi home screen"></div>
       <div class="dev d3"><img src="img/wadi-product.jpg" alt="Wadi product page"></div>
-      <span class="tag" style="left:2%;bottom:14%">Checkout in <b>3 steps</b></span>
-      <span class="tag" style="right:0;bottom:4%">27 linked screens</span>
+      <span class="tag" style="left:2%;bottom:20%">Live <b>tee customizer</b></span>
+      <span class="tag" style="right:0;bottom:2%">27 linked screens</span>
     </div>
   </div>
 </section>
@@ -102,7 +105,7 @@ a{color:inherit}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .filters button{min-height:44px;padding:8px 18px;border-radius:30px;border:1.5px solid var(--line);background:var(--paper);color:var(--text);font:600 15px Inter;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--text);color:var(--bone);border-color:var(--text)}
-.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:28px;overflow:hidden;color:#fff;margin-bottom:28px}
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:28px;overflow:hidden;color:#fff}
 .feat .shelf{position:relative;min-height:460px;display:flex;align-items:center;justify-content:center;gap:14px;padding:40px 20px;background:rgba(0,0,0,.12)}
 .feat .shelf .dev{position:relative;width:clamp(110px,11vw,150px);border-radius:24px;padding:5px}.feat .shelf .dev img{border-radius:20px}
 .feat .shelf .dev:nth-child(odd){transform:translateY(26px)}
@@ -113,6 +116,17 @@ a{color:inherit}
 .feat .txt p{margin:0;opacity:.88}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:20px;background:rgba(255,255,255,.16)}
 .feat .btn{align-self:flex-start;background:#fff;color:#0E1A17;border-color:#fff}
+.feat:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.feat:nth-of-type(even) .shelf{order:2}
+.feat .shelf.web{flex-direction:column;gap:22px;padding:clamp(24px,4vw,48px)}
+.feat .shelf.web .brw{width:100%;transform:none}
+.feat .scr{position:relative;aspect-ratio:16/10;overflow:hidden;background:#fff}
+.feat .scr img{position:absolute;left:0;top:0;width:100%;display:block;animation:pan 26s ease-in-out infinite alternate}
+.feat .scr:hover img{animation-play-state:paused}
+@keyframes pan{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(var(--end,-80%))}}
+.feat .tees{display:flex;gap:12px;justify-content:center}
+.feat .tees img{width:clamp(58px,7vw,92px);aspect-ratio:1;object-fit:cover;border-radius:16px;box-shadow:0 12px 24px rgba(0,0,0,.35);transition:transform .25s}
+.feat .tees img:hover{transform:translateY(-6px) rotate(-3deg)}
+.feat .kind .new{margin-left:10px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .card{background:var(--paper);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(14,26,23,.14)}
@@ -128,7 +142,7 @@ a{color:inherit}
 .card .go{margin-top:auto;padding-top:10px;font-weight:600;color:var(--teal)}
 .new{display:inline-block;margin-left:8px;font-size:12px;font-weight:700;background:var(--acc);color:#1b0f05;padding:3px 9px;border-radius:12px;vertical-align:middle}
 .empty{padding:40px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:24px}
-@media(max-width:860px){.feat{grid-template-columns:1fr}.feat .shelf{min-height:360px}.grid{grid-template-columns:1fr}}
+@media(max-width:860px){.feat,.feat:nth-of-type(even){grid-template-columns:1fr}.feat:nth-of-type(even) .shelf{order:0}.feat .shelf{min-height:360px}.grid{grid-template-columns:1fr}}
 @media(max-width:520px){.feat .shelf .dev:nth-child(n+4){display:none}}
 </style>
 <section class="band" id="work"><div class="wrap">
@@ -136,7 +150,7 @@ a{color:inherit}
     <div><h2>Selected work</h2><p>Every project here is published on my Behance. New ones are added here automatically within a few hours.</p></div>
     <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
   </div>
-  <div id="featured"></div>
+  <div id="featured" style="display:grid;gap:28px;margin-bottom:28px"></div>
   <div class="grid" id="grid"><div class="empty">Loading projects…</div></div>
 </div></section>
 
@@ -204,17 +218,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\/(www\.)?behance\.net\//.test(u||'')?u:'https://www.behance.net/salehremah';
-const safeImg=u=>/^img\/[\w.-]+\.(jpe?g|png|webp|gif)$/i.test(u||'')?u:'';
+const safeImg=u=>(/^img\/[\w.-]+\.(jpe?g|png|webp|gif)$/i.test(u||'')||/^https:\/\/mir-s3-cdn-cf\.behance\.net\/[\w\/.%-]+$/i.test(u||''))?u:'';
+const safeVid=u=>/^img\/[\w.-]+\.mp4$/i.test(u||'')?u:'';
 const safeCol=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#0B7A6B';
 document.getElementById('yr').textContent=new Date().getFullYear();
 let all=[],filter='All';
 const groupOf=p=>/graphic|advert|brand|poster|print/i.test((p.kind||'')+' '+(p.tags||[]).join(' '))&&!/ui|ux|app|web/i.test(p.kind||'')?'Graphic design':'UI/UX';
 const isNew=p=>{const d=new Date(p.date+'T00:00:00');return !isNaN(d)&&(Date.now()-d)/864e5<21};
 
-function featured(p){
+function shelf(p){
+  if(p.layout==='web'){
+    const vid=safeVid(p.video),page=safeImg(p.page),poster=safeImg(p.poster)||safeImg(p.image);
+    const main=vid?`<video src="${vid}" poster="${poster}" autoplay muted loop playsinline aria-label="${esc(p.title)} website"></video>`
+      :`<div class="scr"><img src="${page||poster}" alt="${esc(p.title)} full page" loading="lazy" onload="this.style.setProperty('--end',-(100-100*this.parentNode.clientHeight/this.clientHeight)+'%')"></div>`;
+    const ex=(p.extras||[]).map(safeImg).filter(Boolean);
+    return `<div class="shelf web"><div class="brw"><div class="bb"><i></i><i></i><i></i></div>${main}</div>${ex.length?`<div class="tees">${ex.map(s=>`<img src="${s}" alt="" loading="lazy">`).join('')}</div>`:''}</div>`;
+  }
   const sc=(p.screens||[]).map(safeImg).filter(Boolean);
+  return `<div class="shelf">${sc.map(s=>`<div class="dev"><img src="${s}" alt="" loading="lazy"></div>`).join('')}</div>`;
+}
+function featured(p){
   return `<article class="feat" style="background:${safeCol(p.color)}">
-    <div class="shelf">${sc.map(s=>`<div class="dev"><img src="${s}" alt="" loading="lazy"></div>`).join('')}</div>
+    ${shelf(p)}
     <div class="txt">
       <div class="kind">${esc(p.kind)} · ${esc(p.year)}${isNew(p)?'<span class="new">New</span>':''}</div>
       <h3>${esc(p.title)}</h3><div class="sub">${esc(p.subtitle)}</div>
@@ -239,10 +264,10 @@ function card(p){
 }
 function render(){
   const list=all.filter(p=>filter==='All'||groupOf(p)===filter);
-  const f=list.find(p=>p.featured&&(p.screens||[]).length);
-  document.getElementById('featured').innerHTML=f?featured(f):'';
-  const rest=list.filter(p=>p!==f);
-  document.getElementById('grid').innerHTML=rest.length?rest.map(card).join(''):(f?'':'<div class="empty">No projects in this group yet.</div>');
+  const fs=list.filter(p=>p.featured&&((p.screens||[]).length||p.layout==='web'));
+  document.getElementById('featured').innerHTML=fs.map(featured).join('');
+  const rest=list.filter(p=>!fs.includes(p));
+  document.getElementById('grid').innerHTML=rest.length?rest.map(card).join(''):(fs.length?'':'<div class="empty">No projects in this group yet.</div>');
   document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
 }
 function setup(){

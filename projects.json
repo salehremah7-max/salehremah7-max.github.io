@@ -1,37 +1,62 @@
 [
  {
-  "id": "rawy-t-shirt-website-9183",
-  "title": "RAWY ? T-shirt Website",
-  "subtitle": "",
-  "kind": "UI/UX case study",
+  "id": "rawy",
+  "title": "RAWY",
+  "subtitle": "T-shirt store website",
+  "kind": "UI/UX & Motion case study · Website",
   "year": "2026",
   "date": "2026-12-07",
   "url": "https://www.behance.net/gallery/259519183/RAWY-T-shirt-Website-UIUX-Motion-Case-Study",
-  "summary": "RAWY is a concept e-commerce website for a Cairo streetwear tee brand. Online, every tee looks the same: a flat photo on white, no back, no fit, and custom-print sites make you imagine your design until it arrives. The…",
+  "summary": "A concept online store for a Cairo streetwear brand where you design the tee yourself: a hero slider where every tee brings its own world, a 360° view to check the tee from every angle, and a live customizer that shows your art on the tee before you order.",
   "tags": [
-   "UI/UX"
+   "Website",
+   "E-commerce",
+   "Motion",
+   "Prototype"
   ],
-  "color": "#0B7A6B"
+  "image": "img/rawy-cover.jpg",
+  "video": "img/rawy-hero.mp4",
+  "poster": "img/rawy-hero.jpg",
+  "page": "img/rawy-page.jpg",
+  "extras": [
+   "img/rawy-sun.jpg",
+   "img/rawy-wave.jpg",
+   "img/rawy-palm.jpg",
+   "img/rawy-eye.jpg"
+  ],
+  "color": "#161616",
+  "accent": "#F26A21",
+  "featured": true,
+  "layout": "web"
  },
  {
-  "id": "wadi-camping-gear-e-commerce-8809",
-  "title": "Wadi ? Camping Gear E-commerce",
-  "subtitle": "",
-  "kind": "UI/UX case study",
+  "id": "wadi-web",
+  "title": "Wadi",
+  "subtitle": "Camping gear store website · Arabic RTL",
+  "kind": "UI/UX case study · Website",
   "year": "2026",
   "date": "2026-12-07",
   "url": "https://www.behance.net/gallery/259518809/Wadi-Camping-Gear-E-commerce-UIUX-Case-Study",
-  "summary": "???? ???? ???????? ?????? ??????? ?? ???. ????? ?????? ????? ?? ?????? ???????? ??? ????? ?????: ???? ?????? ?????? ????? \"???? ?????\" ???? ????? ???????? ?????? ?????? ????? ????? ????? ????? ?????? ?????? ???…",
+  "summary": "An Arabic, right-to-left online store for camping gear in Egypt, designed from the home page to checkout: a shop with quick filters, a “Build your kit” tool that totals price and discount as you pick, a ready-made bundle, reviews and a cash-on-delivery checkout.",
   "tags": [
-   "UI/UX"
+   "Website",
+   "Arabic RTL",
+   "E-commerce",
+   "Design system"
   ],
-  "color": "#C8102E"
+  "image": "img/wadi-web-hero.jpg",
+  "poster": "img/wadi-web-hero.jpg",
+  "page": "img/wadi-web-page.jpg",
+  "color": "#1F3B2E",
+  "accent": "#E0B85C",
+  "featured": true,
+  "layout": "web"
  },
  {
   "id": "wadi",
   "title": "Wadi",
   "subtitle": "Camping gear shopping app",
-  "kind": "UI/UX case study",
+  "kind": "UI/UX case study · Mobile app",
   "year": "2026",
   "date": "2026-12-05",
   "url": "https://www.behance.net/gallery/259509291/Wadi-Camping-Gear-Shopping-App-UIUX-Case-Study",
@@ -51,7 +76,8 @@
    "img/wadi-track.jpg"
   ],
   "color": "#0B7A6B",
-  "featured": true
+  "featured": true,
+  "layout": "phones"
  },
  {
   "id": "furniture",
