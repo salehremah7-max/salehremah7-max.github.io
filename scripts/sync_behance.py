@@ -38,6 +38,26 @@ def text_of(desc):
     return t
 
 
+def garbled(t):
+    """True when most letters were lost (the feed replaces Arabic with '?')."""
+    return bool(t) and t.count("?") > max(5, len(t) * 0.2)
+
+
+def page_info(url):
+    """Read the project page for a clean description and cover, when Behance allows it."""
+    try:
+        page = get(url).decode("utf-8", "replace")
+    except Exception as e:
+        print("page fetch failed:", e, file=sys.stderr)
+        return {}
+    out = {}
+    for key in ("og:description", "og:image", "og:title"):
+        m = re.search(r'<meta[^>]+property="%s"[^>]+content="([^"]*)"' % key, page)
+        if m:
+            out[key] = html.unescape(m.group(1)).strip()
+    return out
+
+
 def guess_kind(title, desc):
     s = f"{title} {desc}".lower()
     if re.search(r"case study", s) and re.search(r"ui|ux|app|web", s):
@@ -48,6 +68,8 @@ def guess_kind(title, desc):
 
 
 def clean_title(title):
+    # Behance's RSS turns non-Latin characters (like "—" or Arabic) into "?"
+    title = re.sub(r"\s\?\s", " — ", title)
     parts = [p.strip() for p in re.split(r"\s*\|\s*", title) if p.strip()]
     main = parts[0] if parts else title
     head = re.split(r"\s+[—–-]\s+", main, maxsplit=1)
@@ -69,12 +91,32 @@ def main():
         if not gid or gid in have:
             continue
         raw_title = html.unescape((item.findtext("title") or "").strip())
-        desc_html = item.findtext("description") or ""
+        # Behance puts raw <img> tags inside <description>, so read it as XML
+        desc_el = item.find("description")
+        desc_html = ""
+        img_src = None
+        if desc_el is not None:
+            desc_html = "".join(desc_el.itertext())
+            for im in desc_el.iter("img"):
+                img_src = im.get("src")
+                break
+        if not img_src:
+            m = re.search(r"""<img[^>]+src=["']([^"']+)["']""", desc_html)
+            img_src = html.unescape(m.group(1)) if m else None
         desc = text_of(desc_html)
         try:
             d = parsedate_to_datetime(item.findtext("pubDate"))
         except Exception:
             d = datetime.utcnow()
+        info = {}
+        if garbled(desc) or "?" in raw_title:
+            info = page_info(link)
+            if info.get("og:title") and not garbled(info["og:title"]):
+                raw_title = re.sub(r"\s*::\s*Behance\s*$", "", info["og:title"])
+            if info.get("og:description") and not garbled(info["og:description"]):
+                desc = info["og:description"]
+            elif garbled(desc):
+                desc = ""
         title, sub = clean_title(raw_title)
         kind = guess_kind(raw_title, desc)
         entry = {
@@ -89,11 +131,14 @@ def main():
             "tags": [t for t in ["UI/UX" if "UI" in kind else "Graphic design"]],
             "color": COLORS[int(gid) % len(COLORS)],
         }
-        m = re.search(r'<img[^>]+src="([^"]+)"', desc_html)
-        if m:
-            src = html.unescape(m.group(1))
+        cover = img_src or info.get("og:image")
+        if not cover:
+            enc = item.find("enclosure")
+            cover = enc.get("url") if enc is not None else None
+        if cover:
+            src = cover
             src = src.replace("/projects/404/", "/projects/808/")  # bigger cover when available
-            for candidate in (src, html.unescape(m.group(1))):
+            for candidate in (src, cover):
                 try:
                     data = get(candidate)
                     ext = ".png" if data[:4] == b"\x89PNG" else ".jpg"
@@ -103,6 +148,8 @@ def main():
                     break
                 except Exception as e:
                     print("cover download failed:", candidate, e, file=sys.stderr)
+            if "image" not in entry and cover.startswith("https://mir-s3-cdn-cf.behance.net/"):
+                entry["image"] = cover  # show it straight from Behance's CDN
         projects.append(entry)
         have.add(gid)
         added.append(title)
