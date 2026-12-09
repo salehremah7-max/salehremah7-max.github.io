@@ -1,5 +1,28 @@
 [
  {
+  "id": "rawy-studio",
+  "title": "RAWY Studio",
+  "subtitle": "Order & print dashboard for a tee brand",
+  "kind": "UI/UX case study · Dashboard",
+  "year": "2026",
+  "date": "2026-12-09",
+  "url": "https://www.behance.net/gallery/259696241/RAWY-Studio-Order-Print-Dashboard-UIUX-Case-Study",
+  "summary": "The back office behind the RAWY store: one dashboard that takes every order from paid, to printed, to the customer’s door. A print queue built like a kanban, file checks before the press, a variables-based design system with light and dark modes, 4 mobile screens and a full Arabic RTL version.",
+  "tags": [
+   "Dashboard",
+   "Design system",
+   "Arabic RTL",
+   "Prototype"
+  ],
+  "image": "img/rawy-studio-cover.jpg",
+  "poster": "img/rawy-studio-page.jpg",
+  "page": "img/rawy-studio-page.jpg",
+  "color": "#0E1A17",
+  "accent": "#F28A3C",
+  "featured": true,
+  "layout": "web"
+ },
+ {
   "id": "rawy",
   "title": "RAWY",
   "subtitle": "T-shirt store website",
