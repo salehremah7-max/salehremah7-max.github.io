@@ -1,0 +1,80 @@
+/* Motion layer. Every hidden start state sits under html.mo, which motion.js only
+   sets when the visitor has not asked for reduced motion, so without JS nothing is hidden. */
+:root{--out:cubic-bezier(.16,1,.3,1);--pop:cubic-bezier(.34,1.45,.64,1)}
+@keyframes m-up{from{opacity:0;transform:translateY(34px)}}
+@keyframes m-word{from{transform:translateY(112%)}}
+@keyframes m-stand{from{opacity:0;transform:translateY(190px) rotate(0) scale(.9)}}
+@keyframes m-device{from{opacity:0;transform:translateY(130%)}}
+@keyframes m-browser{from{opacity:0;transform:perspective(1100px) translateY(90px) rotateX(24deg)}}
+@keyframes m-pop{from{opacity:0;transform:scale(.6)}}
+@keyframes m-draw{from{stroke-dashoffset:1}}
+@keyframes m-pass{40%{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 22%,transparent)}}
+@keyframes m-photo{from{clip-path:inset(100% 0 0 0 round 18px)}to{clip-path:inset(0 0 0 0 round 18px)}}
+
+/* Headlines: words rise out of their own line */
+.w{display:inline-block;overflow:hidden;font-style:normal;vertical-align:bottom;padding:.14em .04em .2em;margin:-.14em -.04em -.2em}
+.w>b{display:inline-block;font-weight:inherit}
+.mo .hero h1 .w>b{animation:m-word .9s var(--out) calc(80ms + var(--i)*65ms) backwards}
+.mo .contact h2:not(.in) .w>b{transform:translateY(112%)}
+.mo .contact h2.in .w>b{animation:m-word .9s var(--out) calc(var(--i)*65ms) backwards}
+
+/* Until its words are wrapped, the headline would flash in place and then jump */
+.mo:not(.ready) .hero h1{visibility:hidden}
+
+/* Hero: the devices are set down on the stand one after the other */
+.mo .hero p{animation:m-up .8s var(--out) .45s backwards}
+.mo .hero .ctas{animation:m-up .8s var(--out) .55s backwards}
+.mo .hero .facts{animation:m-up .8s var(--out) .65s backwards}
+.mo .stand .hb{animation:m-stand 1.2s var(--out) .15s backwards,float 8s ease-in-out infinite}
+.mo .stand:not(.in) :is(.d2,.d3,.tag){opacity:0}
+.mo .stand.in .d2{animation:m-stand 1.2s var(--out) .38s backwards,float 7s ease-in-out -2s infinite}
+.mo .stand.in .d3{animation:m-stand 1.2s var(--out) .54s backwards,float 7s ease-in-out -4s infinite}
+.mo .stand.in .tag{animation:m-pop .5s var(--pop) .9s backwards}
+.mo .stand.in .tag:last-of-type{animation-delay:1.05s}
+@media(hover:hover) and (pointer:fine) and (min-width:861px){
+  .mo .stand{transform-style:preserve-3d;transform:perspective(1300px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+  .mo .stand .d2{transform:translateZ(70px)}
+  .mo .stand .d3{transform:translateZ(35px) rotate(7deg)}
+  .mo[dir=rtl] .stand .d3{transform:translateZ(35px) rotate(-7deg)}
+  .mo .stand .tag{transform:translateZ(100px)}
+}
+
+/* Blocks that rise in as they enter the screen */
+.mo .rv:not(.in){opacity:0}
+.mo .rv.in{animation:m-up .8s var(--out) var(--d,0ms) backwards}
+
+/* Featured work: the coloured card is always there, its contents arrive */
+.mo .feat:not(.in) :is(.dev,.brw,.tees img,.spin,.txt>*){opacity:0}
+.mo .feat.in .shelf .dev{animation:m-device 1s var(--out) calc(var(--i)*90ms) backwards}
+.mo .feat.in .brw{animation:m-browser 1.1s var(--out) backwards}
+.mo .feat.in .tees img{animation:m-pop .55s var(--pop) calc(350ms + var(--i)*80ms) backwards}
+.mo .feat.in .spin{animation:m-pop .7s var(--pop) .55s backwards}
+.mo .feat.in .txt>*{animation:m-up .75s var(--out) calc(120ms + var(--i)*60ms) backwards}
+.mo .feat.still :is(.dev,.brw,.tees img,.spin,.txt>*){animation:none!important}
+
+/* RAWY tee: 40 frames, turned by scrolling or dragging */
+.shelf.web.has-spin .tees{align-self:stretch;justify-content:flex-start;padding-inline-end:clamp(130px,14vw,190px)}
+.shelf.web.has-spin .tees img{flex:0 1 auto;width:clamp(40px,5.4vw,76px)}
+.spin{position:absolute;z-index:2;inset-inline-end:clamp(6px,1.6vw,22px);bottom:clamp(8px,1.6vw,22px);width:clamp(136px,16vw,220px);aspect-ratio:1;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;filter:drop-shadow(0 18px 22px rgba(0,0,0,.5))}
+.spin:active{cursor:grabbing}
+.spin i{position:absolute;inset:0;background:url(img/rawy-spin.webp) 0 0/800% 500% no-repeat}
+.spin span{position:absolute;left:50%;bottom:-2px;translate:-50% 0;padding:3px 10px;border-radius:20px;background:#fff;color:#0E1A17;font:600 12px/1.4 Inter,sans-serif;direction:ltr}
+
+/* What I do: icons draw themselves, then the process runs left to right */
+.mo .svc article:not(.in) svg *{opacity:0}
+.mo .svc article.in svg *{stroke-dasharray:1;animation:m-draw 1s ease-out calc(var(--d,0ms) + 300ms + var(--i)*110ms) backwards}
+.mo .steps:not(.in) span{opacity:0}
+.mo .steps.in span{animation:m-up .6s var(--out) calc(var(--i)*110ms) backwards,m-pass .8s ease calc(750ms + var(--i)*150ms)}
+.steps span:nth-child(1){--i:0}.steps span:nth-child(2){--i:1}.steps span:nth-child(3){--i:2}.steps span:nth-child(4){--i:3}.steps span:nth-child(5){--i:4}.steps span:nth-child(6){--i:5}
+
+.mo .me.in .ph{animation:m-photo 1.1s var(--out) .25s backwards}
+
+/* The brand dot marks the section you are in */
+.nav{position:relative}
+.nav .dot{position:absolute;left:0;top:calc(100% + 4px);width:6px;height:6px;border-radius:50%;background:var(--acc);opacity:0;transition:transform .5s var(--out),opacity .3s}
+.nav a[aria-current]{opacity:1}
+
+@media print{.mo *{opacity:1!important;animation:none!important}}
+
+/* The hero stand is always laid out left to right, so its Arabic labels need their own direction */
+.stand .tag{unicode-bidi:plaintext}

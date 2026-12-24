@@ -47,6 +47,7 @@
    "img/rawy-palm.jpg",
    "img/rawy-eye.jpg"
   ],
+  "spin": true,
   "color": "#161616",
   "accent": "#F26A21",
   "featured": true,
