@@ -71,7 +71,7 @@ window.motion=(()=>{
     $('.spin').forEach(e=>{if(!e.dataset.on){e.dataset.on=1;spin(e)}});
     if(!on)return;
     $('.feat').forEach(f=>{
-      index($('.dev',f));index($('.tees img',f));index($('.txt>*',f));
+      index($('.dev',f));index($('.tees img',f));
       if(still)f.classList.add('in','still');
     });
     if(!still){$('#grid .card').forEach(c=>c.classList.add('rv'));watch($('.feat:not(.in),#grid .card:not(.in)'))}
@@ -98,7 +98,9 @@ window.motion=(()=>{
 
     split(document.querySelector('.hero h1'));root.classList.add('ready');split(document.querySelector('.contact h2'));
     $('.svc article svg').forEach(s=>{index([...s.children]);[...s.children].forEach(c=>c.setAttribute('pathLength',1))});
-    const rv=$('.head>div:first-child,.filters,.svc article,.about h2,.me,.about .wrap>div:last-child>*,.contact .wrap>p,.contact .links');
+    const text=$('.head>div:first-child,.filters,.about h2,.about .wrap>div:last-child>*,.contact .wrap>p,.contact .links');
+    text.forEach(e=>e.classList.add('text'));
+    const rv=[...text,...$('.svc article,.me')];
     rv.forEach(e=>e.classList.add('rv'));
     watch([...rv,...$('.steps,.contact h2')]);
 

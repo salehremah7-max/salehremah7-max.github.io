@@ -2,6 +2,7 @@
    sets when the visitor has not asked for reduced motion, so without JS nothing is hidden. */
 :root{--out:cubic-bezier(.16,1,.3,1);--pop:cubic-bezier(.34,1.45,.64,1)}
 @keyframes m-up{from{opacity:0;transform:translateY(34px)}}
+@keyframes m-fade{from{opacity:0}}
 @keyframes m-word{from{transform:translateY(112%)}}
 @keyframes m-stand{from{opacity:0;transform:translateY(190px) rotate(0) scale(.9)}}
 @keyframes m-device{from{opacity:0;transform:translateY(130%)}}
@@ -22,9 +23,7 @@
 .mo:not(.ready) .hero h1{visibility:hidden}
 
 /* Hero: the devices are set down on the stand one after the other */
-.mo .hero p{animation:m-up .8s var(--out) .45s backwards}
-.mo .hero .ctas{animation:m-up .8s var(--out) .55s backwards}
-.mo .hero .facts{animation:m-up .8s var(--out) .65s backwards}
+.mo .hero :is(p,.ctas,.facts){animation:m-fade .4s ease-out .2s backwards}
 .mo .stand .hb{animation:m-stand 1.2s var(--out) .15s backwards,float 8s ease-in-out infinite}
 .mo .stand:not(.in) :is(.d2,.d3,.tag){opacity:0}
 .mo .stand.in .d2{animation:m-stand 1.2s var(--out) .38s backwards,float 7s ease-in-out -2s infinite}
@@ -42,15 +41,17 @@
 /* Blocks that rise in as they enter the screen */
 .mo .rv:not(.in){opacity:0}
 .mo .rv.in{animation:m-up .8s var(--out) var(--d,0ms) backwards}
+/* Text only fades, and fast, so motion never holds up reading */
+.mo .rv.text.in{animation:m-fade .35s ease-out backwards}
 
 /* Featured work: the coloured card is always there, its contents arrive */
-.mo .feat:not(.in) :is(.dev,.brw,.tees img,.spin,.txt>*){opacity:0}
+.mo .feat:not(.in) :is(.dev,.brw,.tees img,.spin,.txt){opacity:0}
 .mo .feat.in .shelf .dev{animation:m-device 1s var(--out) calc(var(--i)*90ms) backwards}
 .mo .feat.in .brw{animation:m-browser 1.1s var(--out) backwards}
 .mo .feat.in .tees img{animation:m-pop .55s var(--pop) calc(350ms + var(--i)*80ms) backwards}
 .mo .feat.in .spin{animation:m-pop .7s var(--pop) .55s backwards}
-.mo .feat.in .txt>*{animation:m-up .75s var(--out) calc(120ms + var(--i)*60ms) backwards}
-.mo .feat.still :is(.dev,.brw,.tees img,.spin,.txt>*){animation:none!important}
+.mo .feat.in .txt{animation:m-fade .35s ease-out backwards}
+.mo .feat.still :is(.dev,.brw,.tees img,.spin,.txt){animation:none!important}
 
 /* RAWY tee: 40 frames, turned by scrolling or dragging */
 .shelf.web.has-spin .tees{align-self:stretch;justify-content:flex-start;padding-inline-end:clamp(130px,14vw,190px)}
