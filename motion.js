@@ -74,7 +74,7 @@ window.motion=(()=>{
       index($('.dev',f));index($('.tees img',f));
       if(still)f.classList.add('in','still');
     });
-    if(!still){$('#grid .card').forEach(c=>c.classList.add('rv'));watch($('.feat:not(.in),#grid .card:not(.in)'))}
+    if(!still){$('#work .grid .card').forEach(c=>c.classList.add('rv'));watch($('.feat:not(.in),#work .grid .card:not(.in)'))}
   }
 
   function start(){

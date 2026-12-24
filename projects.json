@@ -8,6 +8,7 @@
   "date": "2026-12-09",
   "url": "https://www.behance.net/gallery/259696241/RAWY-Studio-Order-Print-Dashboard-UIUX-Case-Study",
   "summary": "The back office behind the RAWY store: one dashboard that takes every order from paid, to printed, to the customer’s door. A print queue built like a kanban, file checks before the press, a variables-based design system with light and dark modes, 4 mobile screens and a full Arabic RTL version.",
+  "short": "One dashboard that takes every tee order from paid, to printed, to the customer’s door.",
   "tags": [
    "Dashboard",
    "Design system",
@@ -31,6 +32,7 @@
   "date": "2026-12-07",
   "url": "https://www.behance.net/gallery/259519183/RAWY-T-shirt-Website-UIUX-Motion-Case-Study",
   "summary": "A concept online store for a Cairo streetwear brand where you design the tee yourself: a hero slider where every tee brings its own world, a 360° view to check the tee from every angle, and a live customizer that shows your art on the tee before you order.",
+  "short": "A concept tee store where you design the tee yourself and see it from every angle before you order.",
   "tags": [
    "Website",
    "E-commerce",
@@ -55,13 +57,14 @@
  },
  {
   "id": "wadi-web",
-  "title": "Wadi",
+  "title": "Wadi Web",
   "subtitle": "Camping gear store website · Arabic RTL",
   "kind": "UI/UX case study · Website",
   "year": "2026",
   "date": "2026-12-07",
   "url": "https://www.behance.net/gallery/259518809/Wadi-Camping-Gear-E-commerce-UIUX-Case-Study",
   "summary": "An Arabic, right-to-left online store for camping gear in Egypt, designed from the home page to checkout: a shop with quick filters, a “Build your kit” tool that totals price and discount as you pick, a ready-made bundle, reviews and a cash-on-delivery checkout.",
+  "short": "An Arabic camping store where you build your kit and see the price change as you pick.",
   "tags": [
    "Website",
    "Arabic RTL",
@@ -78,13 +81,14 @@
  },
  {
   "id": "wadi",
-  "title": "Wadi",
+  "title": "Wadi App",
   "subtitle": "Camping gear shopping app",
   "kind": "UI/UX case study · Mobile app",
   "year": "2026",
   "date": "2026-12-05",
   "url": "https://www.behance.net/gallery/259509291/Wadi-Camping-Gear-Shopping-App-UIUX-Case-Study",
   "summary": "A mobile shop that helps people find the right tent, sleeping bag or backpack and check out without friction: onboarding with personalisation, browsing by need, specs you can scan in a second, a 3-step checkout and order tracking. 27 linked screens built on a small component library.",
+  "short": "Find the right tent or backpack and check out in 3 steps. 27 linked screens.",
   "tags": [
    "Mobile app",
    "E-commerce",
@@ -112,6 +116,7 @@
   "date": "2026-02-02",
   "url": "https://www.behance.net/gallery/243395791/Furniture-app",
   "summary": "A furniture store for mobile and web: seasonal offers up front, rooms as categories and recommended pieces, wrapped in a deep green and gold look.",
+  "short": "A furniture store for mobile and web, with rooms as categories and seasonal offers up front.",
   "credits": "With Karim Alaa and Hanan Abdalrahman",
   "tags": [
    "Mobile app",
