@@ -302,7 +302,8 @@ function setLang(l){
   drawFilters();drawUpdated();if(all.length)render();
 }
 document.getElementById('flip').addEventListener('input',e=>{e.target.closest('.flip').style.cssText=`--v:${e.target.value}%;animation:none`});
-document.getElementById('lang').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+// ?lang= in the address wins on the next load, so it has to follow the button
+document.getElementById('lang').addEventListener('click',()=>{setLang(lang==='ar'?'en':'ar');const u=new URL(location);u.searchParams.delete('lang');if(lang==='ar')u.searchParams.set('lang','ar');history.replaceState(null,'',u)});
 {let l=new URLSearchParams(location.search).get('lang');if(!l){try{l=localStorage.getItem('lang')}catch(e){}}if(l==='ar')setLang('ar');}
 window.motion?.start();
 function setup(){
