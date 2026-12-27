@@ -1,38 +1,13 @@
 [
  {
-  "id": "rawy-studio",
-  "title": "RAWY Studio",
-  "subtitle": "Order & print dashboard for a tee brand",
-  "kind": "UI/UX case study · Dashboard",
-  "year": "2026",
-  "date": "2026-12-09",
-  "url": "https://www.behance.net/gallery/259696241/RAWY-Studio-Order-Print-Dashboard-UIUX-Case-Study",
-  "summary": "The back office behind the RAWY store: one dashboard that takes every order from paid, to printed, to the customer’s door. A print queue built like a kanban, file checks before the press, a variables-based design system with light and dark modes, 4 mobile screens and a full Arabic RTL version.",
-  "short": "One dashboard that takes every tee order from paid, to printed, to the customer’s door.",
-  "tags": [
-   "Dashboard",
-   "Design system",
-   "Arabic RTL",
-   "Prototype"
-  ],
-  "image": "img/rawy-studio-cover.jpg",
-  "poster": "img/rawy-studio-page.jpg",
-  "page": "img/rawy-studio-page.jpg",
-  "color": "#0E1A17",
-  "accent": "#F28A3C",
-  "featured": true,
-  "layout": "web"
- },
- {
   "id": "rawy",
   "title": "RAWY",
   "subtitle": "T-shirt store website",
   "kind": "UI/UX & Motion case study · Website",
   "year": "2026",
-  "date": "2026-12-07",
+  "date": "2026-12-27",
   "url": "https://www.behance.net/gallery/259519183/RAWY-T-shirt-Website-UIUX-Motion-Case-Study",
-  "summary": "A concept online store for a Cairo streetwear brand where you design the tee yourself: a hero slider where every tee brings its own world, a 360° view to check the tee from every angle, and a live customizer that shows your art on the tee before you order.",
-  "short": "A concept tee store where you design the tee yourself and see it from every angle before you order.",
+  "summary": "A concept store for a Cairo streetwear brand where you put your own art on the tee. 38 screens, each in English and Arabic, from the home page to tracking the order.",
   "tags": [
    "Website",
    "E-commerce",
@@ -40,44 +15,118 @@
    "Prototype"
   ],
   "image": "img/rawy-cover.jpg",
-  "video": "img/rawy-hero.mp4",
-  "poster": "img/rawy-hero.jpg",
-  "page": "img/rawy-page.jpg",
-  "extras": [
-   "img/rawy-sun.jpg",
-   "img/rawy-wave.jpg",
-   "img/rawy-palm.jpg",
-   "img/rawy-eye.jpg"
-  ],
-  "spin": true,
-  "color": "#161616",
-  "accent": "#F26A21",
+  "color": "#C9D3C1",
   "featured": true,
-  "layout": "web"
+  "layout": "stage",
+  "parts": [
+   {
+    "image": "img/rawy-fit.webp",
+    "name": "Fit Match",
+    "text": "Type two measurements of a tee you like and get your size."
+   },
+   {
+    "image": "img/rawy-check.webp",
+    "name": "Print Check",
+    "text": "Stops a blurry picture before it goes in the bag."
+   },
+   {
+    "image": "img/rawy-story.webp",
+    "name": "Story Tag",
+    "text": "A voice note on the hem. Scan the code to hear it."
+   },
+   {
+    "image": "img/rawy-proof.webp",
+    "name": "The Proof",
+    "text": "You see the real print size and say yes before it prints."
+   },
+   {
+    "image": "img/rawy-crew.webp",
+    "name": "Crew orders",
+    "text": "One link for the group. Everyone picks a size and pays for one tee."
+   }
+  ],
+  "ar": {
+   "title": "راوي",
+   "subtitle": "موقع متجر تيشيرتات",
+   "summary": "متجر تخيّلي لبراند ستريت وير من القاهرة، بتحط فيه رسمتك على التيشيرت. 38 شاشة، كل واحدة بالعربي والإنجليزي، من الصفحة الرئيسية لحد تتبع الطلب.",
+   "parts": [
+    {
+     "image": "img/rawy-fit-ar.webp",
+     "name": "قيس على تيشيرت عندك",
+     "text": "اكتب مقاسين من تيشيرت بتحبه، ويطلعلك مقاسك."
+    },
+    {
+     "image": "img/rawy-check-ar.webp",
+     "name": "فحص الطباعة",
+     "text": "بيوقف الصورة المغبّشة قبل ما تدخل الشنطة."
+    },
+    {
+     "image": "img/rawy-story-ar.webp",
+     "name": "تاج الحكاية",
+     "text": "رسالة صوتية على طرف التيشيرت. امسح الكود واسمعها."
+    },
+    {
+     "image": "img/rawy-proof-ar.webp",
+     "name": "البروفة",
+     "text": "تشوف مقاس الطباعة الحقيقي وتوافق قبل ما نطبع."
+    },
+    {
+     "image": "img/rawy-crew-ar.webp",
+     "name": "طلب الشلة",
+     "text": "لينك واحد للشلة. كل واحد يختار مقاسه ويدفع تمن تيشيرته."
+    }
+   ]
+  }
+ },
+ {
+  "id": "rawy-studio",
+  "title": "RAWY Studio",
+  "subtitle": "Order and print dashboard",
+  "kind": "UI/UX case study · Dashboard",
+  "year": "2026",
+  "date": "2026-12-09",
+  "url": "https://www.behance.net/gallery/259696241/RAWY-Studio-Order-Print-Dashboard-UIUX-Case-Study",
+  "summary": "The back office behind the RAWY store. One dashboard takes every order from paid, to printed, to the customer’s door, in light and dark, with Arabic screens too.",
+  "tags": [
+   "Dashboard",
+   "Design system",
+   "Arabic RTL",
+   "Prototype"
+  ],
+  "image": "img/rawy-studio.webp",
+  "color": "#0E1A17",
+  "featured": true,
+  "layout": "half",
+  "ar": {
+   "title": "راوي ستوديو",
+   "subtitle": "داشبورد الطلبات والطباعة",
+   "summary": "الإدارة اللي ورا متجر راوي. داشبورد واحدة بتمشّي كل طلب من الدفع، للطباعة، لحد باب العميل، بوضع فاتح وغامق وشاشات بالعربي."
+  }
  },
  {
   "id": "wadi-web",
   "title": "Wadi Web",
-  "subtitle": "Camping gear store website · Arabic RTL",
+  "subtitle": "Arabic website for a camping gear store",
   "kind": "UI/UX case study · Website",
   "year": "2026",
   "date": "2026-12-07",
   "url": "https://www.behance.net/gallery/259518809/Wadi-Camping-Gear-E-commerce-UIUX-Case-Study",
-  "summary": "An Arabic, right-to-left online store for camping gear in Egypt, designed from the home page to checkout: a shop with quick filters, a “Build your kit” tool that totals price and discount as you pick, a ready-made bundle, reviews and a cash-on-delivery checkout.",
-  "short": "An Arabic camping store where you build your kit and see the price change as you pick.",
+  "summary": "A right-to-left store for camping gear in Egypt. Build your kit, and the price and discount add up as you pick.",
   "tags": [
    "Website",
    "Arabic RTL",
    "E-commerce",
    "Design system"
   ],
-  "image": "img/wadi-web-hero.jpg",
-  "poster": "img/wadi-web-hero.jpg",
-  "page": "img/wadi-web-page.jpg",
+  "image": "img/wadi-web-page.jpg",
   "color": "#1F3B2E",
-  "accent": "#E0B85C",
   "featured": true,
-  "layout": "web"
+  "layout": "half",
+  "ar": {
+   "title": "موقع وادي",
+   "subtitle": "موقع عربي لمتجر أدوات تخييم",
+   "summary": "متجر من اليمين للشمال لأدوات التخييم في مصر. جهّز عدّتك، والسعر والخصم بيتحسبوا وإنت بتختار."
+  }
  },
  {
   "id": "wadi",
@@ -87,8 +136,7 @@
   "year": "2026",
   "date": "2026-12-05",
   "url": "https://www.behance.net/gallery/259509291/Wadi-Camping-Gear-Shopping-App-UIUX-Case-Study",
-  "summary": "A mobile shop that helps people find the right tent, sleeping bag or backpack and check out without friction: onboarding with personalisation, browsing by need, specs you can scan in a second, a 3-step checkout and order tracking. 27 linked screens built on a small component library.",
-  "short": "Find the right tent or backpack and check out in 3 steps. 27 linked screens.",
+  "summary": "A mobile shop that helps you find the right tent, sleeping bag or backpack: specs you can scan in a second, a 3-step checkout and order tracking. 27 linked screens built on a small component library.",
   "tags": [
    "Mobile app",
    "E-commerce",
@@ -105,7 +153,12 @@
   ],
   "color": "#0B7A6B",
   "featured": true,
-  "layout": "phones"
+  "layout": "phones",
+  "ar": {
+   "title": "تطبيق وادي",
+   "subtitle": "تطبيق تسوق أدوات تخييم",
+   "summary": "متجر موبايل بيساعدك تلاقي الخيمة أو الـ sleeping bag أو الشنطة المناسبة: مواصفات تتقري في ثانية، دفع في 3 خطوات وتتبع للطلب. 27 شاشة مربوطة مبنية على مكتبة components صغيرة."
+  }
  },
  {
   "id": "furniture",
@@ -115,8 +168,7 @@
   "year": "2026",
   "date": "2026-02-02",
   "url": "https://www.behance.net/gallery/243395791/Furniture-app",
-  "summary": "A furniture store for mobile and web: seasonal offers up front, rooms as categories and recommended pieces, wrapped in a deep green and gold look.",
-  "short": "A furniture store for mobile and web, with rooms as categories and seasonal offers up front.",
+  "summary": "A furniture store for mobile and web, with rooms as categories and seasonal offers up front.",
   "credits": "With Karim Alaa and Hanan Abdalrahman",
   "tags": [
    "Mobile app",
@@ -124,11 +176,17 @@
    "UI/UX"
   ],
   "image": "img/furniture.jpg",
-  "color": "#1F6F63"
+  "color": "#1F6F63",
+  "ar": {
+   "title": "تطبيق أثاث",
+   "kind": "تصميم UI/UX",
+   "summary": "متجر أثاث للموبايل والويب، الأوض فيه أقسام وعروض الموسم في الأول.",
+   "credits": "مع كريم علاء وحنان عبد الرحمن"
+  }
  },
  {
   "id": "nescafe",
-  "title": "Nescafé — Recharge your energy",
+  "title": "Nescafé: Recharge your energy",
   "subtitle": "Ad design",
   "kind": "Graphic design",
   "year": "2023",
@@ -140,6 +198,11 @@
    "Photo manipulation"
   ],
   "image": "img/nescafe.jpg",
-  "color": "#C8102E"
+  "color": "#C8102E",
+  "ar": {
+   "title": "نسكافيه: اشحن طاقتك",
+   "kind": "جرافيك ديزاين",
+   "summary": "سلسلة إعلانات بتحوّل بريك القهوة لوقفة بنزينة: البرطمان والمج في محطة بنزين نسكافيه، مع جملة «اشحن طاقتك»."
+  }
  }
 ]

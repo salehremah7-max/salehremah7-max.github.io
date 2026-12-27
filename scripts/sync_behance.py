@@ -1,6 +1,6 @@
 """Add new Behance projects to projects.json, with their cover image.
 
-Runs daily from GitHub Actions. Uses only the Python standard library.
+Runs every 6 hours from GitHub Actions, after test_sync.py. Uses only the Python standard library.
 """
 import html
 import json
@@ -39,8 +39,8 @@ def text_of(desc):
 
 
 def garbled(t):
-    """True when most letters were lost (the feed replaces Arabic with '?')."""
-    return bool(t) and t.count("?") > max(5, len(t) * 0.2)
+    """True when letters were lost (the feed replaces Arabic with '?')."""
+    return "??" in (t or "")
 
 
 def page_info(url):
@@ -60,9 +60,9 @@ def page_info(url):
 
 def guess_kind(title, desc):
     s = f"{title} {desc}".lower()
-    if re.search(r"case study", s) and re.search(r"ui|ux|app|web", s):
+    if re.search(r"case study", s) and re.search(r"\b(ui|ux|apps?|web(site)?)\b", s):
         return "UI/UX case study"
-    if re.search(r"\bui\b|\bux\b|ui/ux|app|website|web design|dashboard|landing", s):
+    if re.search(r"\b(ui|ux|apps?|website|web design|dashboard|landing)\b", s):
         return "UI/UX design"
     return "Graphic design"
 
@@ -84,6 +84,8 @@ def main():
     projects = json.loads(DATA.read_text(encoding="utf-8"))
     have = {gallery_id(p.get("url")) for p in projects}
     root = ET.fromstring(get(FEED))
+    if root.find(".//item") is None:
+        sys.exit("The Behance feed came back with no projects.")
     added = []
     for i, item in enumerate(root.iter("item")):
         link = (item.findtext("link") or "").strip()
@@ -107,7 +109,7 @@ def main():
         try:
             d = parsedate_to_datetime(item.findtext("pubDate"))
         except Exception:
-            d = datetime.utcnow()
+            d = datetime.now()
         info = {}
         if garbled(desc) or "?" in raw_title:
             info = page_info(link)
@@ -117,6 +119,9 @@ def main():
                 desc = info["og:description"]
             elif garbled(desc):
                 desc = ""
+        if garbled(raw_title):
+            print("title unreadable, not added:", link, file=sys.stderr)
+            continue
         title, sub = clean_title(raw_title)
         kind = guess_kind(raw_title, desc)
         entry = {
@@ -136,12 +141,11 @@ def main():
             enc = item.find("enclosure")
             cover = enc.get("url") if enc is not None else None
         if cover:
-            src = cover
-            src = src.replace("/projects/404/", "/projects/808/")  # bigger cover when available
+            src = cover.replace("/projects/404/", "/projects/max_808_webp/")  # twice the size, and a light file
             for candidate in (src, cover):
                 try:
                     data = get(candidate)
-                    ext = ".png" if data[:4] == b"\x89PNG" else ".jpg"
+                    ext = {b"\xff\xd8": ".jpg", b"\x89P": ".png", b"RI": ".webp"}[data[:2]]  # KeyError: not a picture
                     name = f"behance-{gid}{ext}"
                     (IMG / name).write_bytes(data)
                     entry["image"] = f"img/{name}"

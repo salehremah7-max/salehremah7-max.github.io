@@ -6,7 +6,6 @@ window.motion=(()=>{
   if(on)root.classList.add('mo');
   reduce.addEventListener('change',e=>{if(e.matches)root.classList.remove('mo')});
   const $=(s,r=document)=>[...r.querySelectorAll(s)];
-  const index=els=>els.forEach((e,i)=>e.style.setProperty('--i',i));
 
   // Wrap each word so it can rise out of its line. Text and inner tags stay as they are.
   function split(h){
@@ -25,20 +24,7 @@ window.motion=(()=>{
     });
   }
 
-  // Reveal on entry. Items that arrive together are staggered; items already passed just show.
-  const io=on&&new IntersectionObserver(es=>{
-    let n=0;
-    es.forEach(e=>{
-      const passed=e.boundingClientRect.bottom<0;
-      if(!e.isIntersecting&&!passed)return;
-      if(passed)e.target.classList.add('still');
-      else e.target.style.setProperty('--d',Math.min(n++,5)*80+'ms');
-      e.target.classList.add('in');io.unobserve(e.target);
-    });
-  },{rootMargin:'0px 0px -10% 0px',threshold:.08});
-  const watch=els=>els.forEach(e=>io.observe(e));
-
-  // RAWY tee
+  // RAWY tee: the printed back faces you while the tee is in the middle of the screen
   const spins=new Set();let ticking=false;
   function draw(s){
     const f=((Math.round(s.a/9)%40)+40)%40;
@@ -50,7 +36,7 @@ window.motion=(()=>{
       if(!s.el.isConnected){spins.delete(s);return}
       const r=s.el.getBoundingClientRect(),h=innerHeight;
       if(r.bottom<-100||r.top>h+100)return;
-      const scroll=on?180-((r.top+r.height/2)/h-.68)*300:0;
+      const scroll=on?180-((r.top+r.height/2)/h-.55)*240:180;
       const to=scroll+s.drag,d=to-s.a;
       s.a+=on&&!s.held?d*.16:d;draw(s);
       if(Math.abs(to-s.a)>.5)more=true;
@@ -60,22 +46,14 @@ window.motion=(()=>{
   function ask(){if(!ticking){ticking=true;requestAnimationFrame(tick)}}
   addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
   function spin(el){
-    const s={el,i:el.querySelector('i'),a:on?90:0,f:-1,drag:0,held:false};let x=0;
+    const s={el,i:el.querySelector('i'),a:on?90:180,f:-1,drag:0,held:false};let x=0;
     el.addEventListener('pointerdown',e=>{s.held=true;x=e.clientX;el.setPointerCapture(e.pointerId)});
     el.addEventListener('pointermove',e=>{if(!s.held)return;s.drag-=(e.clientX-x)*1.1;x=e.clientX;ask()});
     ['pointerup','pointercancel'].forEach(t=>el.addEventListener(t,()=>{s.held=false}));
     spins.add(s);draw(s);ask();
   }
 
-  function scan(still){
-    $('.spin').forEach(e=>{if(!e.dataset.on){e.dataset.on=1;spin(e)}});
-    if(!on)return;
-    $('.feat').forEach(f=>{
-      index($('.dev',f));index($('.tees img',f));
-      if(still)f.classList.add('in','still');
-    });
-    if(!still){$('#work .grid .card').forEach(c=>c.classList.add('rv'));watch($('.feat:not(.in),#work .grid .card:not(.in)'))}
-  }
+  function scan(){$('.spin').forEach(spin)}
 
   function start(){
     // Nav dot
@@ -96,38 +74,10 @@ window.motion=(()=>{
     document.fonts&&document.fonts.ready.then(()=>mark(true));mark();
     if(!on)return;
 
-    split(document.querySelector('.hero h1'));root.classList.add('ready');split(document.querySelector('.contact h2'));
-    $('.svc article svg').forEach(s=>{index([...s.children]);[...s.children].forEach(c=>c.setAttribute('pathLength',1))});
-    const text=$('.head>div:first-child,.filters,.about h2,.about .wrap>div:last-child>*,.contact .wrap>p,.contact .links');
-    text.forEach(e=>e.classList.add('text'));
-    const rv=[...text,...$('.svc article,.me')];
-    rv.forEach(e=>e.classList.add('rv'));
-    watch([...rv,...$('.steps,.contact h2')]);
-
-    // On phones the stand sits below the fold, so its phone and labels wait until it is in view
-    const stand=document.querySelector('.stand');
-    const so=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting||x.boundingClientRect.bottom<0)){stand.classList.add('in');so.disconnect()}},{threshold:.4});
-    so.observe(stand);
-
-    // Count up the first fact
-    const n=document.querySelector('.facts strong'),end=n&&/^\d+$/.test(n.textContent)?+n.textContent:0;
-    if(end){
-      const t0=performance.now()+650;n.style.fontVariantNumeric='tabular-nums';
-      const step=t=>{const p=Math.min(1,Math.max(0,(t-t0)/1100));n.textContent=Math.round(end*(1-(1-p)**3));if(p<1)requestAnimationFrame(step)};
-      requestAnimationFrame(step);
-    }
-
-    // The stand leans towards the pointer
-    const hero=document.querySelector('.hero');
-    if(matchMedia('(hover:hover) and (pointer:fine)').matches){
-      let tx=0,ty=0,x=0,y=0,run=false;
-      const go=()=>{x+=(tx-x)*.08;y+=(ty-y)*.08;
-        stand.style.setProperty('--ry',x.toFixed(2)+'deg');stand.style.setProperty('--rx',y.toFixed(2)+'deg');
-        run=Math.abs(tx-x)+Math.abs(ty-y)>.02;if(run)requestAnimationFrame(go)};
-      const kick=()=>{if(!run){run=true;requestAnimationFrame(go)}};
-      hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5)*14;ty=(.5-(e.clientY-r.top)/r.height)*9;kick()});
-      hero.addEventListener('pointerleave',()=>{tx=ty=0;kick()});
-    }
+    const end=document.querySelector('.contact h2');
+    split(document.querySelector('.hero h1'));root.classList.add('ready');split(end);
+    const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){end.classList.add('in');io.disconnect()}},{threshold:.2});
+    io.observe(end);
   }
   return {scan,start};
 })();
