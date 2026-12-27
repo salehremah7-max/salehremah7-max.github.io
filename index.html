@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saleh Remah — UI/UX</title>
-<meta name="description" content="Saleh Remah, UI/UX designer in Egypt. Mobile apps and websites from flows to polished, prototyped products. Case studies: RAWY, Wadi, Furniture app and more.">
-<link rel="canonical" href="https://salehremah7-max.github.io/">
+<title>Saleh Remah, UI/UX designer</title>
+<meta name="description" content="Saleh Remah, UI/UX designer in Egypt. Mobile apps and websites in Arabic and English, from flows to linked prototypes. Case studies: RAWY, RAWY Studio, Wadi and more.">
+<link rel="alternate" hreflang="en" href="https://salehremah7-max.github.io/">
+<link rel="alternate" hreflang="ar" href="https://salehremah7-max.github.io/?lang=ar">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salehremah7-max.github.io/">
-<meta property="og:title" content="Saleh Remah — UI/UX Designer">
-<meta property="og:description" content="I design apps people enjoy using. Case studies, prototypes and design systems.">
+<meta property="og:title" content="Saleh Remah, UI/UX designer">
+<meta property="og:description" content="I design apps and websites people enjoy using, in Arabic and English. Case studies, prototypes and design systems.">
 <meta property="og:image" content="https://salehremah7-max.github.io/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,25 +19,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: confident, warm, product-minded — a designer showing shipped-looking work
-   IDEA: a phone stand / product shelf — the work is held up like objects, not thumbnails
-   PICTURE: a fan of real Wadi screens in device frames, floating over a deep field
-   COLOUR and TYPE: deep ink-green field, bone paper bands, one orange accent; Inter Tight + Inter
-   LAYOUT: full-bleed bands; hero, featured case study, work list, services, about, contact */
-:root{color-scheme:light dark;--ink:#0E1A17;--deep:#0E1A17;--bone:light-dark(#F4F1EA,#121a18);--paper:light-dark(#FFFFFF,#18221f);--text:light-dark(#0E1A17,#EDEAE3);--soft:light-dark(#55615d,#a7b2ad);--line:light-dark(#dcd6ca,#2a3632);--acc:#F28A3C;--teal:#0B7A6B}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* IDEA: work that reads in both directions. The hero is one screen, English left of the line, Arabic right.
+   COLOUR and TYPE: ink-green field, cool paper, one orange; each case study brings its own colour. Inter Tight + Inter
+   LAYOUT: full-bleed bands; the newest case study gets the stage, the rest sit in a two-column grid */
+:root{color-scheme:light dark;--deep:#0E1A17;--bone:light-dark(#F1F4EF,#121a18);--paper:light-dark(#FFFFFF,#18221f);--text:light-dark(#0E1A17,#EDEAE3);--soft:light-dark(#55615d,#a7b2ad);--line:light-dark(#d5ddd4,#2a3632);--acc:#F28A3C;--teal:light-dark(#0B7A6B,#4DBFAE)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bone);color:var(--text);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}
+h1,h2,h3,h4{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}
+p{text-wrap:pretty}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.wrap{width:min(1240px,100% - max(10vw,36px));margin-inline:auto}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:40px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}.btn.fill{background:var(--acc);border-color:var(--acc);color:#1b0f05}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 html[lang=ar] body,html[lang=ar] .btn,html[lang=ar] button{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif}
-html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] strong{font-family:"IBM Plex Sans Arabic","Inter Tight",sans-serif!important;letter-spacing:0;line-height:1.25}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] h4{font-family:"IBM Plex Sans Arabic","Inter Tight",sans-serif!important;letter-spacing:0;line-height:1.25}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="motion.css">
 <script src="motion.js"></script>
@@ -46,7 +45,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] strong{font-fam
 <style>
 .top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(10px);color:#EDEAE3}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
-.brand{font:700 19px "Inter Tight",Inter,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand{font:700 19px "Inter Tight",Inter,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px}
 .brand i{width:12px;height:12px;border-radius:50%;background:var(--acc)}
 .nav{display:flex;gap:26px;font-weight:500;font-size:15px}.nav a{text-decoration:none;opacity:.8}.nav a:hover{opacity:1}
 .top .btn{min-height:40px;padding:8px 18px;font-size:14px}
@@ -60,168 +59,148 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] strong{font-fam
 <header class="top"><div class="wrap">
   <a class="brand" href="#home"><i></i>Saleh Remah</a>
   <nav class="nav"><a href="#work" data-i18n="nWork">Work</a><a href="#services" data-i18n="nDo">What I do</a><a href="#about" data-i18n="nAbout">About</a><a href="#contact" data-i18n="nContact">Contact</a></nav>
-  <div class="tr"><button class="lang" id="lang" type="button" lang="ar" data-goatcounter-click="language-toggle" data-goatcounter-title="Language toggle" aria-label="عرض الموقع بالعربي">عربي</button><a class="btn cvb" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-header" data-goatcounter-title="Download CV (header)" data-i18n="cv">CV ↓</a><a class="btn hide-s" href="https://www.behance.net/salehremah" data-goatcounter-click="behance-header" data-goatcounter-title="Behance (header)">Behance ↗</a></div>
+  <div class="tr"><button class="lang" id="lang" type="button" lang="ar" data-goatcounter-click="language-toggle" data-goatcounter-title="Language toggle" aria-label="عرض الموقع بالعربي">عربي</button><a class="btn cvb" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-header" data-goatcounter-title="Download CV (header)">CV</a><a class="btn hide-s" href="https://www.behance.net/salehremah" data-goatcounter-click="behance-header" data-goatcounter-title="Behance (header)">Behance</a></div>
 </div></header>
 
 <style>
-.hero{background:var(--deep);color:#EDEAE3;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(40px,6vw,80px)}
-.hero h1{font-size:clamp(40px,4.6vw,68px);font-weight:800}
-.hero h1 span{color:var(--acc)}
-.hero p{font-size:clamp(17px,1.6vw,20px);color:#b9c4bf;max-width:30em;margin:22px 0 30px}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.glow{position:absolute;width:720px;height:720px;right:-160px;top:-120px;border-radius:50%;background:radial-gradient(circle,#0B7A6B 0%,transparent 62%);opacity:.55;pointer-events:none}
-.stand{position:relative;height:clamp(420px,46vw,600px);direction:ltr}
-.dev{position:absolute;width:clamp(150px,15vw,214px);aspect-ratio:375/812;border-radius:34px;background:#070b0a;padding:7px;box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
-.dev img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:27px;display:block}
-.brw{border-radius:16px;overflow:hidden;background:#070b0a;box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
-.bb{height:26px;display:flex;align-items:center;gap:6px;padding-left:12px;background:#1d2623}.bb i{width:9px;height:9px;border-radius:50%;background:#E5594F}.bb i+i{background:#E9B53F}.bb i+i+i{background:#5DBB63}
-.brw video,.brw>img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
-.stand .hb{position:absolute;left:0;top:6%;width:78%;transform:rotate(-3deg);animation:float 8s ease-in-out infinite}
-.stand .d2{left:56%;top:26%;z-index:2;width:clamp(140px,14vw,200px);animation:float 7s ease-in-out -2s infinite}
-.stand .d3{left:78%;top:34%;transform:rotate(7deg);width:clamp(120px,12vw,170px);animation:float 7s ease-in-out -4s infinite}
-@keyframes float{50%{translate:0 -12px}}
-.hero .wrap{position:relative;z-index:1}html[dir=rtl] .glow{right:auto;left:-160px}html[dir=rtl] .stand .hb{left:auto;right:0}html[dir=rtl] .stand .d2{left:auto;right:56%}html[dir=rtl] .stand .d3{left:auto;right:78%;transform:rotate(-7deg)}html[dir=rtl] .stand .tag:first-of-type{left:auto!important;right:2%}html[dir=rtl] .stand .tag:last-of-type{right:auto!important;left:0}.brand{white-space:nowrap}
-.tag{position:absolute;z-index:3;background:#fff;color:#0E1A17;font-weight:600;font-size:14px;padding:9px 16px;border-radius:30px;box-shadow:0 14px 30px rgba(0,0,0,.3);white-space:nowrap}
-.tag b{color:var(--teal)}
-.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
-.facts div{font-size:14px;color:#9fb0aa}.facts strong{display:block;font:700 28px "Inter Tight",Inter,sans-serif;color:#EDEAE3}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stand{height:400px;max-width:520px;width:100%;margin:0 auto}.stand .hb{width:92%}.stand .d3{display:none}.stand .d2{left:auto;right:2%}
-.hero .wrap{gap:0}.hero .wrap>div:first-child{display:contents}.hero .stand{order:1;margin-top:28px}.hero .facts{order:2;margin-top:32px;gap:20px 28px}}
-@media(max-width:520px){.hero .facts{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;line-height:1.4}.hero .facts strong{font-size:24px;line-height:1.5;white-space:nowrap}html[lang=ar] .hero .facts strong{font-size:20px}.hero .facts div:nth-child(2){min-width:max-content}}
+.hero{background:var(--deep);color:#EDEAE3}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center;padding-block:clamp(36px,4vw,64px)}
+.hero h1{font-size:clamp(38px,4.2vw,60px);font-weight:800}
+.hero p{font-size:clamp(17px,1.4vw,19px);color:#b9c4bf;max-width:30em;margin:22px 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+/* Both pictures are cropped so the tee sits in the exact middle of each: the two halves always meet */
+.flip{--v:50%;margin:0}
+.flip .langs{display:flex;justify-content:space-between;padding:0 4px 10px;font-weight:600;font-size:15px}
+.flip .view{position:relative;aspect-ratio:8/5;border-radius:18px;overflow:hidden;background:#F26A21}
+.flip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.flip .en{clip-path:inset(0 calc(100% - var(--v)) 0 0)}
+/* The slider is the real control. It hangs over both edges by half a thumb, so the thumb and the line stay together */
+.flip input{position:absolute;inset-block:0;left:-32px;width:calc(100% + 64px);height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;appearance:none;-webkit-appearance:none}
+.flip input::-webkit-slider-thumb{-webkit-appearance:none;width:64px;height:900px}
+.flip input::-moz-range-thumb{width:64px;height:900px;border:0}
+.flip .line{position:absolute;inset-block:0;left:var(--v);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.flip .line::after{content:"";position:absolute;left:50%;top:66%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E1A17' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/24px no-repeat;box-shadow:0 4px 14px rgba(14,26,23,.35)}
+/* A finger scrolling past must not move the line: on touch only the handle column reacts */
+@media(hover:none){.flip input{pointer-events:none}.flip input::-webkit-slider-thumb{pointer-events:auto}.flip input::-moz-range-thumb{pointer-events:auto}}
+.flip input:focus-visible+.line::after{outline:3px solid #0E1A17;outline-offset:3px}
+.flip figcaption{padding:12px 4px 0;font-size:15px;color:#b9c4bf}html[dir=rtl] .flip figcaption{direction:rtl}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(38px,6.6vw,56px)}}
+@media(max-width:560px){.flip .view{aspect-ratio:780/1080}.flip .line::after{top:52%}}
 </style>
 <section class="hero" id="home">
-  <div class="glow"></div>
   <div class="wrap">
     <div>
-      <h1 data-i18n="h1">I design apps &amp; websites people <span>enjoy using.</span></h1>
-      <p data-i18n="heroP">I'm Saleh Remah, a UI/UX designer in Egypt. I take an idea from flows and wireframes to a polished, prototyped product, with a design system behind every screen.</p>
-      <div class="ctas"><a class="btn fill" href="#work" data-i18n="seeWork">See my work</a><a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-hero" data-goatcounter-title="Download CV (hero)" data-i18n="dlCv">Download CV ↓</a></div>
-      <div class="facts"><div data-i18n="f1"><strong>27</strong>linked app screens</div><div data-i18n="f2"><strong>AR + EN</strong>RTL &amp; LTR interfaces</div><div data-i18n="f3"><strong>4</strong>full case studies</div></div>
+      <h1 data-i18n="h1">I design apps &amp; websites people enjoy using.</h1>
+      <p data-i18n="heroP">I'm Saleh Remah, a UI/UX designer in Egypt. I design in Arabic and English, from the first flow to a prototype you can tap through.</p>
+      <div class="ctas"><a class="btn fill" href="#work" data-i18n="seeWork">See my work</a><a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-hero" data-goatcounter-title="Download CV (hero)" data-i18n="dlCv">Download CV</a></div>
     </div>
-    <div class="stand" aria-label="Screens from the RAWY website and the Wadi app">
-      <div class="brw hb"><div class="bb"><i></i><i></i><i></i></div><video src="img/rawy-hero.mp4" poster="img/rawy-hero.jpg" autoplay muted loop playsinline aria-label="RAWY website hero slider"></video></div>
-      <div class="dev d2"><img src="img/wadi-home.jpg" alt="Wadi home screen"></div>
-      <div class="dev d3"><img src="img/wadi-product.jpg" alt="Wadi product page"></div>
-      <span class="tag" style="left:2%;bottom:20%" data-i18n="tag1">Live <b>tee customizer</b></span>
-      <span class="tag" style="right:0;bottom:2%" data-i18n="tag2">27 linked screens</span>
-    </div>
+    <figure class="flip" dir="ltr">
+      <div class="langs" aria-hidden="true"><span>English</span><span lang="ar">عربي</span></div>
+      <div class="view">
+        <picture><source media="(max-width:560px)" srcset="img/rawy-ar-phone.webp"><img src="img/rawy-ar.webp" alt="RAWY home page in Arabic" data-ar="الصفحة الرئيسية لراوي بالعربي"></picture>
+        <picture><source media="(max-width:560px)" srcset="img/rawy-en-phone.webp"><img class="en" src="img/rawy-en.webp" alt="RAWY home page in English" data-ar="الصفحة الرئيسية لراوي بالإنجليزي"></picture>
+        <input type="range" id="flip" value="50" autocomplete="off"><i class="line"></i>
+      </div>
+      <figcaption><label for="flip" data-i18n="cap">RAWY, a T-shirt store I designed in both languages. Drag the line to switch.</label></figcaption>
+    </figure>
   </div>
 </section>
 
 <style>
 .band{padding:clamp(56px,8vw,110px) 0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
-.head h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px 24px;flex-wrap:wrap;margin-bottom:36px}
+.head h2,.about h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
 .head p{color:var(--soft);max-width:34em;margin:10px 0 0}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
-.filters button{min-height:44px;padding:8px 18px;border-radius:30px;border:1.5px solid var(--line);background:var(--paper);color:var(--text);font:600 15px Inter;cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--text);color:var(--bone);border-color:var(--text)}
-.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:28px;overflow:hidden;color:#fff}
-.feat .shelf{position:relative;min-height:460px;display:flex;align-items:center;justify-content:center;gap:14px;padding:40px 20px;background:rgba(0,0,0,.12)}
-.feat .shelf .dev{position:relative;width:clamp(110px,11vw,150px);border-radius:24px;padding:5px}.feat .shelf .dev img{border-radius:20px}
-.feat .shelf .dev:nth-child(odd){transform:translateY(26px)}
-.feat .txt{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:16px}
-.kind{font-size:14px;font-weight:600;opacity:.8}
-.feat h3{font-size:clamp(34px,4vw,48px);font-weight:800}
-.feat .sub{font-size:20px;font-weight:500;margin-top:-6px;opacity:.9}
-.feat .txt p{margin:0;opacity:.88}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:20px;background:rgba(255,255,255,.16)}
-.feat .btn{align-self:flex-start;background:#fff;color:#0E1A17;border-color:#fff}
-.feat:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.feat:nth-of-type(even) .shelf{order:2}
-.feat .shelf.web{flex-direction:column;gap:22px;padding:clamp(24px,4vw,48px)}
-.feat .shelf.web .brw{width:100%;transform:none}
-.feat .scr{position:relative;aspect-ratio:16/10;overflow:hidden;background:#fff}
-.feat .scr img{position:absolute;left:0;top:0;width:100%;display:block;animation:pan 26s ease-in-out infinite alternate}
-.feat .scr:hover img{animation-play-state:paused}
-@keyframes pan{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(var(--end,-80%))}}
-.feat .tees{display:flex;gap:12px;justify-content:center}
-.feat .tees img{width:clamp(58px,7vw,92px);aspect-ratio:1;object-fit:cover;border-radius:16px;box-shadow:0 12px 24px rgba(0,0,0,.35);transition:transform .25s}
-.feat .tees img:hover{transform:translateY(-6px) rotate(-3deg)}
-.feat .kind .new{margin-inline-start:10px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.card{background:var(--paper);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(14,26,23,.14)}
-.card .pic{aspect-ratio:16/10;overflow:hidden;position:relative}
-.card .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
-.card:hover .pic img{transform:scale(1.04)}
-.card .ph{position:absolute;inset:0;display:grid;place-items:center;padding:30px;color:#fff;font:800 clamp(26px,3vw,40px)/1.05 "Inter Tight",Inter,sans-serif;text-align:center}
-.card .body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card .kind{color:var(--soft);opacity:1;display:flex;justify-content:space-between;gap:10px}
-.card h3{font-size:26px;font-weight:700}
-.card p{margin:0;color:var(--soft);font-size:16px}
-.card .credit{font-size:14px;color:var(--soft)}
-.card .go{margin-top:auto;padding-top:10px;font-weight:600;color:var(--teal)}
-.new{display:inline-block;margin-inline-start:8px;font-size:12px;font-weight:700;background:var(--acc);color:#1b0f05;padding:3px 9px;border-radius:12px;vertical-align:middle}
-.short{display:none}
-#other h3{font-size:26px;font-weight:700;margin:56px 0 20px}.grid:empty+#other h3{margin-top:0}
-@media(min-width:861px){.grid .card:only-child{grid-column:1/-1;flex-direction:row}.grid .card:only-child .pic{flex:0 0 46%}.grid .card:only-child .body{justify-content:center;padding:32px 40px}.grid .card:only-child .go{margin-top:0}
-#other .card:only-child .pic{flex-basis:300px}#other .card:only-child .body{padding:22px 32px}#other .card:only-child h3{font-size:22px;margin:0}}
-@media(max-width:860px){.long{display:none}.card .short,.feat .short{display:block}}
-.empty{padding:40px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:24px}
-@media(max-width:860px){.feat,.feat:nth-of-type(even){grid-template-columns:1fr}.feat:nth-of-type(even) .shelf{order:0}.feat .shelf{min-height:360px}.grid{grid-template-columns:1fr}}
-@media(max-width:680px){.feat .shelf:not(.web){justify-content:flex-start;overflow:auto hidden;scroll-snap-type:x proximity;scroll-padding-inline:20px;scrollbar-width:none}.feat .shelf:not(.web)::-webkit-scrollbar{display:none}.feat .shelf:not(.web) .dev{flex:none;width:132px;scroll-snap-align:start}}
-@media(max-width:520px){.feat{position:relative}.feat .kind .new{position:absolute;top:16px;inset-inline-end:16px;margin:0}}
+.filters{display:flex;gap:22px}
+.filters button{min-height:44px;min-width:24px;padding:0;text-align:start;border:0;border-bottom:2px solid transparent;background:none;color:var(--soft);font:600 15px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{color:var(--text);border-color:var(--acc)}
+#projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.feat{grid-column:1/-1;border-radius:28px;overflow:hidden;color:#fff;padding:clamp(24px,4.4vw,56px)}
+.feat h3{font-size:clamp(32px,3.6vw,46px);font-weight:800}
+.feat .sub{font-size:19px;font-weight:600;line-height:1.4;margin-top:10px}
+.feat .txt p{margin:14px 0 26px;max-width:36em}
+.feat .btn{background:#fff;color:#0E1A17;border-color:#fff}
+/* The newest case study: the tee turns next to its story, its five ideas stand below */
+.stage{color:#0E1A17;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:center}
+.stage h3{font-size:clamp(64px,10vw,136px);line-height:.9}html[lang=ar] .stage h3{margin-bottom:.22em}
+.stage .btn{background:#0E1A17;color:#fff;border-color:#0E1A17}
+.parts{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.parts img{display:block;width:100%;aspect-ratio:140/203;border-radius:14px}
+.parts h4{font-size:19px;font-weight:700;line-height:1.25;margin:14px 0 4px}
+.parts p{font-size:15px;line-height:1.45;margin:0}
+.half{grid-column:auto;padding:0;display:flex;flex-direction:column;outline:1px solid rgba(127,143,137,.3);outline-offset:-1px}
+.half .shot{aspect-ratio:4/3;overflow:hidden}
+.half .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.half .txt,.half .txt>div:last-child{flex:1;display:flex;flex-direction:column;align-items:start}.half .txt{padding:clamp(24px,2.8vw,36px)}.half .btn{margin-top:auto}
+.phones .txt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.phones .txt p{margin-top:0}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:20px}
+.row img{display:block;width:100%;aspect-ratio:375/812;object-fit:cover;object-position:top;border:5px solid #070b0a;border-radius:26px;background:#070b0a}
+.oh{grid-column:1/-1;font-size:28px;font-weight:700;margin-top:28px}
+.card{display:block;text-decoration:none}
+.card .pic{aspect-ratio:16/10;overflow:hidden;border-radius:18px;margin-bottom:18px}
+.card .pic img{display:block;width:100%;height:100%;object-fit:cover}
+.card .ph{height:100%;display:grid;place-items:center;padding:30px;color:#fff;font:800 clamp(26px,3vw,40px)/1.05 "Inter Tight",Inter,sans-serif;text-align:center}
+.card h3{font-size:24px;font-weight:700}
+.card p{margin:8px 0 0;color:var(--soft);font-size:16px}
+.card .go{display:inline-block;margin-top:12px;font-weight:600;color:var(--teal);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:text-decoration-color .2s}
+.card:hover .go{text-decoration-color:currentColor}
+.new{margin-inline-start:10px;font-size:13px;font-weight:700;background:var(--acc);color:#1b0f05;padding:3px 9px;border-radius:6px}
+.empty{grid-column:1/-1;padding:40px;text-align:center;color:var(--soft)}
+/* A half card with no neighbour takes the whole row */
+@media(min-width:701px){.wide{grid-column:1/-1;flex-direction:row}.wide .shot{flex:1}}
+/* Small screens: the five ideas and the phones become rows you swipe */
+@media(max-width:1000px){.parts,.row{display:flex;overflow:auto hidden;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,currentColor 45%,transparent) transparent;padding-bottom:16px;margin-inline:calc(-1*clamp(24px,4.4vw,56px));padding-inline:clamp(24px,4.4vw,56px);scroll-padding-inline:clamp(24px,4.4vw,56px)}
+.parts li,.row img{flex:none;width:210px;scroll-snap-align:start}.row img{width:170px}}
+@media(max-width:860px){.stage,.phones .txt{grid-template-columns:minmax(0,1fr)}.phones .txt p{margin-top:14px}.stage h3{font-size:clamp(64px,21vw,136px)}}
+@media(max-width:700px){#projects{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="work"><div class="wrap">
   <div class="head">
-    <div><h2 data-i18n="workH">Selected work</h2><p data-i18n="workP">Case studies from idea to prototype: an order dashboard with dark mode and Arabic, a store with a live tee customizer, an Arabic right-to-left shop and a full shopping app.</p></div>
-    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <div><h2 data-i18n="workH">Selected work</h2><p data-i18n="workP">The full process for each case study is on Behance.</p></div>
+    <div class="filters" id="filters" role="group"></div>
   </div>
-  <div id="featured" style="display:grid;gap:28px;margin-bottom:28px"></div>
-  <div class="grid" id="grid"><div class="empty">Loading projects…</div></div>
-  <div id="other"></div>
+  <div id="projects"><div class="empty" data-i18n="load">Loading projects…</div></div>
 </div></section>
 
 <style>
 .svc{background:var(--paper);border-block:1px solid var(--line)}
-.svc .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.svc article{padding:30px;border-radius:22px;background:var(--bone)}
-.svc .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--teal);margin-bottom:20px}
-.svc h3{font-size:24px;margin-bottom:10px}
-.svc p{margin:0;color:var(--soft)}
-.steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.steps span{padding:10px 18px;border-radius:30px;border:1.5px solid var(--line);font-weight:600;font-size:15px}
-.steps span::after{content:"→";margin-inline-start:12px;color:var(--acc)}html[dir=rtl] .steps span::after{content:"←"}.steps span:last-child::after{content:none}
-@media(max-width:860px){.svc .cols{grid-template-columns:1fr}}
+.svc .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.svc img{display:block;width:100%;height:auto;border-radius:14px}
+.svc h3{font-size:24px;font-weight:700;margin:20px 0 8px}
+.svc p{margin:0;color:var(--soft);max-width:34em}
+@media(max-width:700px){.svc .cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band svc" id="services"><div class="wrap">
-  <div class="head"><div><h2 data-i18n="doH">What I do</h2><p data-i18n="doP">From the first question to a prototype you can tap through.</p></div></div>
+  <div class="head"><h2 data-i18n="doH">What I do</h2></div>
   <div class="cols">
-    <article><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6.5 8l4 8M17.5 8l-4 8"/></svg></div><h3 data-i18n="d1h">UX &amp; flows</h3><p data-i18n="d1p">Personas, user flows and edge cases, so every screen has a reason and no path ends in a dead end.</p></article>
-    <article><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="4"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div><h3 data-i18n="d2h">UI &amp; design systems</h3><p data-i18n="d2p">Clean, consistent interfaces built on components with variants for every state: default, pressed, selected.</p></article>
-    <article><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l13 9-6 1.5L10 20z"/></svg></div><h3 data-i18n="d3h">Prototypes &amp; motion</h3><p data-i18n="d3p">Linked Figma prototypes and motion that show how it feels, not only how it looks.</p></article>
+    <article><div data-i18n="d1i"><img src="img/do-flows.webp" alt="Three RAWY phone screens: failed payment, no search results, empty bag" width="880" height="660" loading="lazy"></div><h3 data-i18n="d1h">UX &amp; flows</h3><p data-i18n="d1p">Every path has an end, also when something goes wrong: a failed payment, an empty bag, a search with no results.</p></article>
+    <article><img src="img/do-system.webp" alt="RAWY buttons, sizes, colours and fields in all their states" data-ar="زراير ومقاسات وألوان وخانات راوي بكل حالاتها" width="880" height="660" loading="lazy"><h3 data-i18n="d2h">UI &amp; design systems</h3><p data-i18n="d2p">Components with a variant for every state, colours as variables, light and dark modes.</p></article>
+    <article><img src="img/do-motion.webp" alt="Five frames of a T-shirt turning from front to back" data-ar="تيشيرت بيلف من الوش للضهر في 5 لقطات" width="880" height="660" loading="lazy"><h3 data-i18n="d3h">Prototypes &amp; motion</h3><p data-i18n="d3p">Linked Figma prototypes you can tap through, and motion where it helps: this tee turns in 40 frames.</p></article>
   </div>
-  <div class="steps" aria-label="How I work" data-i18n="steps"><span>Research</span><span>Flows</span><span>Wireframes</span><span>UI &amp; components</span><span>Prototype</span><span>Case study</span></div>
 </div></section>
 
 <style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:start}
-.about h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
-.about p{margin:0 0 16px}
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.tools span{padding:10px 16px;border-radius:14px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px}
-.me{margin-top:28px;display:flex;gap:22px;align-items:center;padding:24px;border-radius:24px;background:var(--paper);border:1px solid var(--line)}
-.me .ph{flex:none;width:150px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;box-shadow:0 14px 30px rgba(14,26,23,.25)}
-.me dl{margin:0;display:grid;gap:10px;font-size:15px}
-.me dt{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
-.me dd{margin:0;font-weight:600}
-.about .wrap{padding-block:0}
-@media(max-width:860px){.about .wrap{grid-template-columns:1fr;gap:20px}}
-@media(max-width:420px){.me{flex-direction:column;align-items:flex-start}.me .ph{width:100%;max-width:260px}}
+.about .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about .me{display:block;width:100%;max-width:480px;height:auto;border-radius:20px}
+.about p{margin:18px 0 0;max-width:38em}
+.about dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin:32px 0 0;padding-top:26px;border-top:1px solid var(--line)}
+.about dt{font-size:15px;color:var(--soft)}
+.about dd{margin:0;font-weight:600}
+@media(max-width:700px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band about" id="about"><div class="wrap">
-  <div><h2 data-i18n="abH">Hi, I'm Saleh.</h2>
-    <div class="me"><img class="ph" src="img/saleh.jpg" alt="Saleh Remah" width="480" height="600" loading="lazy"><dl data-i18n="me">
-      <div><dt>Based in</dt><dd>Mansoura, Egypt</dd></div>
-      <div><dt>Education</dt><dd>Mansoura University</dd></div>
-      <div><dt>Open to</dt><dd>Full-time · Freelance · Remote</dd></div>
-      <div><dt>Languages</dt><dd>Arabic (native) · English</dd></div>
-    </dl></div></div>
+  <img class="me" src="img/saleh.jpg" alt="Saleh Remah" data-ar="صالح رماح" width="480" height="600" loading="lazy">
   <div>
+    <h2 data-i18n="abH">Hi, I'm Saleh.</h2>
     <p data-i18n="ab1">I'm a UI/UX designer based in Egypt. I started in graphic design, making ads and visuals, and moved into product design because I love solving how things work, not only how they look.</p>
     <p data-i18n="ab2">Today I design mobile apps and websites end to end: research and flows, UI and components, then a prototype and a clear case study that explains every decision.</p>
-    <div class="tools"><span>Figma</span><span>Photoshop</span><span>Prototyping</span><span>Design systems</span><span>Arabic RTL</span></div>
+    <dl data-i18n="me">
+      <div><dt>Based in</dt><dd>Mansoura, Egypt</dd></div>
+      <div><dt>Education</dt><dd>Mansoura University</dd></div>
+      <div><dt>Open to</dt><dd>Full-time, freelance, remote</dd></div>
+      <div><dt>Languages</dt><dd>Arabic (native), English</dd></div>
+      <div><dt>Tools</dt><dd>Figma, FigJam, Photoshop</dd></div>
+    </dl>
   </div>
 </div></section>
 
@@ -232,7 +211,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] strong{font-fam
 .contact p{color:#b9c4bf;margin:20px auto 34px;max-width:32em}
 .links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
 .links .btn:not(.fill){color:#EDEAE3}
-.contact .mail{margin:26px auto 0;font-size:15px;color:#9fb0aa}.contact .mail a{color:#EDEAE3}
+.contact .mail{display:flex;justify-content:center;flex-wrap:wrap;gap:0 min(4vw,24px);margin:20px auto 0;font-size:15px}.contact .mail a{color:#EDEAE3;padding:10px 0}
 footer{background:var(--deep);color:#7f8f89;font-size:14px;border-top:1px solid rgba(255,255,255,.1)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px}
 </style>
@@ -241,11 +220,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <p data-i18n="cP">I'm open to full-time UI/UX roles and freelance projects. Email me and I'll reply within a day.</p>
   <div class="links">
     <a class="btn fill" href="mailto:salehremah7@gmail.com?subject=Hello%20Saleh" data-goatcounter-click="contact-email" data-goatcounter-title="Email button" data-i18n="cEmail">Email me</a>
-    <a class="btn" href="https://wa.me/201121763639" data-goatcounter-click="contact-whatsapp" data-goatcounter-title="WhatsApp">WhatsApp ↗</a>
-    <a class="btn" href="https://www.linkedin.com/in/saleh-remah-486292341/" data-goatcounter-click="contact-linkedin" data-goatcounter-title="LinkedIn">LinkedIn ↗</a>
-    <a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-contact" data-goatcounter-title="Download CV (contact)" data-i18n="dlCv">Download CV ↓</a>
+    <a class="btn" href="https://wa.me/201121763639" data-goatcounter-click="contact-whatsapp" data-goatcounter-title="WhatsApp">WhatsApp</a>
+    <a class="btn" href="https://www.linkedin.com/in/saleh-remah-486292341/" data-goatcounter-click="contact-linkedin" data-goatcounter-title="LinkedIn">LinkedIn</a>
+    <a class="btn" href="cv/Saleh-Remah-UI-UX-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download-contact" data-goatcounter-title="Download CV (contact)" data-i18n="dlCv">Download CV</a>
   </div>
-  <p class="mail"><a href="mailto:salehremah7@gmail.com" data-goatcounter-click="contact-email-text" data-goatcounter-title="Email address link">salehremah7@gmail.com</a> · <a href="https://www.behance.net/salehremah" data-goatcounter-click="behance-contact" data-goatcounter-title="Behance (contact)">Behance</a> · <a href="https://www.instagram.com/saleh_remah10/" data-goatcounter-click="instagram" data-goatcounter-title="Instagram">Instagram</a></p>
+  <p class="mail"><a href="mailto:salehremah7@gmail.com" data-goatcounter-click="contact-email-text" data-goatcounter-title="Email address link">salehremah7@gmail.com</a><a href="https://www.behance.net/salehremah" data-goatcounter-click="behance-contact" data-goatcounter-title="Behance (contact)">Behance</a><a href="https://www.instagram.com/saleh_remah10/" data-goatcounter-click="instagram" data-goatcounter-title="Instagram">Instagram</a></p>
 </div></section>
 <footer><div class="wrap"><span>© <span id="yr"></span> Saleh Remah</span><span id="updated"></span></div></footer>
 
@@ -254,80 +233,75 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\/(www\.)?behance\.net\//.test(u||'')?u:'https://www.behance.net/salehremah';
 const safeImg=u=>(/^img\/[\w.-]+\.(jpe?g|png|webp|gif)$/i.test(u||'')||/^https:\/\/mir-s3-cdn-cf\.behance\.net\/[\w\/.%-]+$/i.test(u||''))?u:'';
-const safeVid=u=>/^img\/[\w.-]+\.mp4$/i.test(u||'')?u:'';
 const safeCol=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#0B7A6B';
 document.getElementById('yr').textContent=new Date().getFullYear();
 let all=[],filter='All';
-const groupOf=p=>/graphic|advert|brand|poster|print/i.test((p.kind||'')+' '+(p.tags||[]).join(' '))&&!/ui|ux|app|web/i.test(p.kind||'')?'Graphic design':'UI/UX';
+const groupOf=p=>/graphic|advert|brand|poster|print/i.test((p.kind||'')+' '+(p.tags||[]).join(' '))&&!/\b(ui|ux|apps?|web(site)?)\b/i.test(p.kind||'')?'Graphic design':'UI/UX';
 const isNew=p=>{const d=new Date(p.date+'T00:00:00');return !isNaN(d)&&(Date.now()-d)/864e5<21};
 
-function shelf(p){
-  if(p.layout==='web'){
-    const vid=safeVid(p.video),page=safeImg(p.page),poster=safeImg(p.poster)||safeImg(p.image);
-    const main=vid?`<video src="${vid}" poster="${poster}" autoplay muted loop playsinline aria-label="${esc(p.title)} website"></video>`
-      :`<div class="scr"><img src="${page||poster}" alt="${esc(p.title)} full page" loading="lazy" onload="this.style.setProperty('--end',-(100-100*this.parentNode.clientHeight/this.clientHeight)+'%')"></div>`;
-    const ex=(p.extras||[]).map(safeImg).filter(Boolean);
-    const turn=p.spin?`<div class="spin" role="img" aria-label="${lang==='ar'?'تيشيرت راوي، اسحبه عشان يلف':'RAWY tee, drag to turn it'}"><i></i><span>360°</span></div>`:'';
-    return `<div class="shelf web${turn?' has-spin':''}"><div class="brw"><div class="bb"><i></i><i></i><i></i></div>${main}</div>${ex.length?`<div class="tees">${ex.map(s=>`<img src="${s}" alt="" loading="lazy">`).join('')}</div>`:''}${turn}</div>`;
-  }
-  const sc=(p.screens||[]).map(safeImg).filter(Boolean);
-  return `<div class="shelf" tabindex="0" role="group" aria-label="${esc(p.title)}">${sc.map(s=>`<div class="dev"><img src="${s}" alt="" loading="lazy"></div>`).join('')}</div>`;
-}
-const AR={"ui": {"nWork": "أعمالي", "nDo": "بعمل إيه", "nAbout": "عني", "nContact": "تواصل", "cv": "CV ↓", "h1": "بصمم تطبيقات ومواقع <span>الناس تحب تستخدمها.</span>", "heroP": "أنا صالح رماح، مصمم UI/UX من مصر. باخد الفكرة من الـ flows والـ wireframes لحد منتج كامل ومتشطّب عليه بروتوتايب، ووراه design system لكل شاشة.", "seeWork": "شوف أعمالي", "dlCv": "حمّل الـ CV ↓", "f1": "<strong>27</strong>شاشة تطبيق مربوطة", "f2": "<strong>عربي + إنجليزي</strong>واجهات RTL و LTR", "f3": "<strong>4</strong>دراسات حالة كاملة", "tag1": "<b>مصمم تيشيرت</b> لايف", "tag2": "27 شاشة مربوطة", "workH": "أعمال مختارة", "workP": "دراسات حالة من الفكرة للبروتوتايب: داشبورد طلبات بوضع غامق وعربي، متجر فيه مصمم تيشيرت لايف، متجر عربي من اليمين للشمال، وتطبيق تسوق كامل.", "doH": "بعمل إيه", "doP": "من أول سؤال لحد بروتوتايب تقدر تدوس عليه.", "d1h": "UX و User flows", "d1p": "Personas وuser flows وكل الحالات الطرفية، عشان كل شاشة يبقى ليها سبب ومفيش طريق يقفل في وش المستخدم.", "d2h": "UI و Design systems", "d2p": "واجهات نضيفة ومتناسقة مبنية على components بـ variants لكل حالة: عادي، مضغوط، مختار.", "d3h": "بروتوتايب وموشن", "d3p": "بروتوتايب Figma مربوط وموشن بيوري إحساس المنتج، مش شكله بس.", "steps": "<span>بحث</span><span>Flows</span><span>Wireframes</span><span>UI و Components</span><span>بروتوتايب</span><span>Case study</span>", "abH": "أهلًا، أنا صالح.", "me": "<div><dt>مكاني</dt><dd>المنصورة، مصر</dd></div><div><dt>التعليم</dt><dd>جامعة المنصورة</dd></div><div><dt>متاح لـ</dt><dd>دوام كامل · فريلانس · ريموت</dd></div><div><dt>اللغات</dt><dd>العربي (لغة أم) · الإنجليزي</dd></div>", "ab1": "أنا مصمم UI/UX من مصر. بدأت في الجرافيك ديزاين بعمل إعلانات وتصميمات، واتنقلت لتصميم المنتجات لأني بحب أحل إزاي الحاجة بتشتغل، مش بس شكلها.", "ab2": "النهارده بصمم تطبيقات موبايل ومواقع من الأول للآخر: بحث وflows، UI وcomponents، وبعدين بروتوتايب وcase study واضحة بتشرح كل قرار.", "cH": "عندك فكرة تطبيق؟ <span>يلا نبنيها.</span>", "cP": "متاح لوظايف UI/UX بدوام كامل ولمشاريع فريلانس. ابعتلي إيميل وهرد عليك خلال يوم.", "cEmail": "ابعتلي إيميل", "case": "اقرأ دراسة الحالة ↗", "view": "شوفه على Behance ↗", "latest": "آخر مشروع: ", "other": "أعمال تانية", "none": "مفيش مشاريع في القسم ده لسه."}, "p": {"rawy-studio": {"short": "داشبورد واحدة بتمشّي كل طلب من الدفع، للطباعة، لحد باب العميل.", "title": "راوي ستوديو", "subtitle": "داشبورد الطلبات والطباعة لبراند تيشيرتات", "kind": "دراسة حالة UI/UX · داشبورد", "summary": "الإدارة اللي ورا متجر راوي: داشبورد واحدة بتمشّي كل طلب من الدفع، للطباعة، لحد باب العميل. طابور طباعة على شكل kanban، فحص للملف قبل المكنة، design system مبني على variables فيه وضع فاتح وغامق، 4 شاشات موبايل ونسخة عربي RTL كاملة."}, "rawy": {"short": "فكرة متجر تيشيرتات من القاهرة بتصمم فيه التيشيرت بنفسك وتشوفه من كل زاوية قبل ما تطلب.", "subtitle": "موقع متجر تيشيرتات", "kind": "دراسة حالة UI/UX وموشن · موقع", "summary": "متجر أونلاين لبراند ستريت وير من القاهرة بتصمم فيه التيشيرت بنفسك: سلايدر في الهيرو كل تيشيرت فيه جايب عالمه معاه، عرض 360° تشوف بيه التيشيرت من كل زاوية، ومصمم لايف بيوريك رسمتك على التيشيرت قبل ما تطلب."}, "wadi-web": {"short": "متجر تخييم عربي بتجهّز فيه عدّتك والسعر بيتحسب وإنت بتختار.", "title": "موقع وادي", "subtitle": "موقع متجر أدوات تخييم · عربي RTL", "kind": "دراسة حالة UI/UX · موقع", "summary": "متجر أونلاين عربي من اليمين للشمال لأدوات التخييم في مصر، متصمم من الصفحة الرئيسية لحد الدفع: متجر بفلاتر سريعة، أداة «جهّز عدّتك» بتحسب السعر والخصم وإنت بتختار، باكدج جاهزة، تقييمات، ودفع عند الاستلام."}, "wadi": {"short": "لاقي الخيمة أو الشنطة المناسبة وادفع في 3 خطوات. 27 شاشة مربوطة.", "title": "تطبيق وادي", "subtitle": "تطبيق تسوق أدوات تخييم", "kind": "دراسة حالة UI/UX · تطبيق موبايل", "summary": "تطبيق تسوق بيساعد الناس تلاقي الخيمة أو الـ sleeping bag أو الشنطة المناسبة وتدفع من غير تعقيد: onboarding متخصص ليك، تصفح حسب الاحتياج، مواصفات تتقري في ثانية، دفع في 3 خطوات وتتبع الطلب. 27 شاشة مربوطة مبنية على مكتبة components صغيرة."}, "furniture": {"short": "متجر أثاث للموبايل والويب، الأوض فيه أقسام وعروض الموسم في الأول.", "title": "تطبيق أثاث", "subtitle": "تطبيق وموقع لتسوق الأثاث", "kind": "تصميم UI/UX", "summary": "متجر أثاث للموبايل والويب: عروض الموسم في الأول، الأوض كأقسام وقطع مقترحة، بلوك أخضر غامق ودهبي.", "credits": "مع كريم علاء وحنان عبد الرحمن"}, "nescafe": {"title": "نسكافيه — اشحن طاقتك", "subtitle": "تصميم إعلان", "kind": "جرافيك ديزاين", "summary": "سلسلة إعلانات بتحوّل بريك القهوة لوقفة بنزينة: البرطمان والمج في محطة بنزين نسكافيه، مع جملة «اشحن طاقتك»."}}, "tags": {"Dashboard": "داشبورد", "Website": "موقع", "E-commerce": "تجارة إلكترونية", "Motion": "موشن", "Prototype": "بروتوتايب", "Arabic RTL": "عربي RTL", "Design system": "ديزاين سيستم", "Mobile app": "تطبيق موبايل", "Advertising": "إعلانات", "Photo manipulation": "فوتو مانيبوليشن"}};
+const AR={
+  nWork:'أعمالي',nDo:'بعمل إيه',nAbout:'عني',nContact:'تواصل',
+  h1:'بصمم تطبيقات ومواقع الناس تحب تستخدمها.',
+  heroP:'أنا صالح رماح، مصمم UI/UX من مصر. بصمم بالعربي والإنجليزي، من أول الـ flows لحد بروتوتايب تقدر تدوس عليه.',
+  cap:'راوي، متجر تيشيرتات صممته باللغتين. اسحب الخط وبدّل بينهم.',
+  seeWork:'شوف أعمالي',dlCv:'حمّل الـ CV',
+  workH:'أعمال مختارة',workP:'كل دراسة حالة تفاصيلها كاملة على Behance.',
+  doH:'بعمل إيه',
+  d1i:'<img src="img/do-flows-ar.webp" alt="3 شاشات موبايل من راوي: الدفع ماتمّش، مفيش نتايج بحث، الشنطة فاضية" width="880" height="660" loading="lazy">',
+  d1h:'UX و User flows',d1p:'كل طريق ليه آخر، حتى لما حاجة تقف: دفع ماتمّش، شنطة فاضية، بحث من غير نتايج.',
+  d2h:'UI و Design systems',d2p:'Components ليها variant لكل حالة، وألوان على variables، ووضع فاتح وغامق.',
+  d3h:'بروتوتايب وموشن',d3p:'بروتوتايب Figma مربوط تقدر تدوس عليه، وموشن في المكان اللي محتاجه. التيشيرت ده بيلف في 40 فريم.',
+  abH:'أهلًا، أنا صالح.',
+  ab1:'أنا مصمم UI/UX من مصر. بدأت في الجرافيك ديزاين بعمل إعلانات وتصميمات، واتنقلت لتصميم المنتجات لأني بحب أحل إزاي الحاجة بتشتغل، مش بس شكلها.',
+  ab2:'النهارده بصمم تطبيقات موبايل ومواقع من الأول للآخر: بحث وflows،&rlm; UI وcomponents، وبعدين بروتوتايب وcase study واضحة بتشرح كل قرار.',
+  me:'<div><dt>مكاني</dt><dd>المنصورة، مصر</dd></div><div><dt>التعليم</dt><dd>جامعة المنصورة</dd></div><div><dt>متاح لـ</dt><dd>دوام كامل، فريلانس، ريموت</dd></div><div><dt>اللغات</dt><dd>العربي (لغة أم)، الإنجليزي</dd></div><div><dt>الأدوات</dt><dd>Figma وFigJam وPhotoshop</dd></div>',
+  cH:'عندك فكرة تطبيق؟ <span>يلا نبنيها.</span>',cP:'متاح لوظايف UI/UX بدوام كامل ولمشاريع فريلانس. ابعتلي إيميل وهرد عليك خلال يوم.',cEmail:'ابعتلي إيميل',
+  case:'اقرأ دراسة الحالة',view:'شوفه على Behance',latest:'آخر تحديث: ',other:'أعمال تانية',new:'جديد',tee:'تيشيرت راوي، اسحبه عشان يلف',filter:'فلتر الأعمال',load:'بحمّل الأعمال…',fail:'الأعمال محمّلتش. هتلاقيها كلها على'};
 let lang='en';
-const L=p=>lang==='ar'&&AR.p[p.id]?{...p,...AR.p[p.id],tags:(p.tags||[]).map(t=>AR.tags[t]||t)}:p;
-const T=k=>lang==='ar'?AR.ui[k]:{case:'Read the case study ↗',view:'View on Behance ↗',latest:'Latest project: ',other:'Other work',none:'No projects in this group yet.'}[k];
+const L=p=>lang==='ar'?{...p,...p.ar}:p;
+const T=k=>lang==='ar'?AR[k]:{case:'Read the case study',view:'View on Behance',latest:'Last update: ',other:'Other work',new:'New',tee:'RAWY T-shirt, drag to turn it',filter:'Filter projects',fail:'Projects could not load. See them all on'}[k];
 const GL=g=>lang==='ar'?({'All':'الكل','UI/UX':'UI/UX','Graphic design':'جرافيك ديزاين'}[g]||g):g;
-// Phones get the short line when a project has one; the full story is on Behance
-const sum=p=>p.short?`<p class="long">${esc(p.summary)}</p><p class="short">${esc(p.short)}</p>`:p.summary?`<p>${esc(p.summary)}</p>`:'';
-function featured(p){p=L(p);
-  return `<article class="feat" style="background:${safeCol(p.color)}">
-    ${shelf(p)}
-    <div class="txt">
-      <div class="kind">${esc(p.kind)} · ${esc(p.year)}${isNew(p)?'<span class="new">New</span>':''}</div>
-      <h3>${esc(p.title)}</h3><div class="sub">${esc(p.subtitle)}</div>
-      ${sum(p)}
-      <div class="chips">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-      <a class="btn" href="${esc(safeUrl(p.url))}" data-goatcounter-click="case-study-${esc(p.id)}" data-goatcounter-title="Case study: ${esc(p.title)}">${T('case')}</a>
-    </div></article>`;
+const img=(u,alt='')=>`<img src="${safeImg(u)}" alt="${esc(alt)}" loading="lazy">`;
+// layout: "stage" = the turning tee and its parts, "half" = one picture, "phones" = a row of screens
+const big=p=>p.featured&&{stage:p.parts,half:p.image,phones:p.screens}[p.layout];
+function featured(p,wide){p=L(p);
+  const art=p.layout==='stage'?`<div class="spin" role="img" aria-label="${T('tee')}"><i></i></div><ul class="parts" tabindex="0">${p.parts.map(x=>`<li>${img(x.image)}<h4>${esc(x.name)}</h4><p>${esc(x.text)}</p></li>`).join('')}</ul>`
+    :p.layout==='phones'?`<div class="row" tabindex="0" role="group" aria-label="${esc(p.title)}">${p.screens.map(s=>img(s)).join('')}</div>`
+    :`<div class="shot">${img(p.image,p.title)}</div>`;
+  const txt=`<div class="txt"><div><h3>${esc(p.title)}</h3><div class="sub">${esc(p.subtitle)}</div></div>
+    <div><p>${esc(p.summary)}</p><a class="btn" href="${esc(safeUrl(p.url))}" data-goatcounter-click="case-study-${esc(p.id)}" data-goatcounter-title="Case study: ${esc(p.title)}" aria-label="${T('case')}: ${esc(p.title)}">${T('case')}</a></div></div>`;
+  return `<article class="feat ${esc(p.layout)}${wide?' wide':''}" style="background:${safeCol(p.color)}">${p.layout==='half'?art+txt:txt+art}</article>`;
 }
 function card(p){p=L(p);
-  const img=safeImg(p.image);
-  const pic=img?`<img src="${img}" alt="${esc(p.title)}" loading="lazy">`:`<div class="ph" style="background:linear-gradient(135deg,${safeCol(p.color)},#0E1A17)">${esc(p.title)}</div>`;
   return `<a class="card" href="${esc(safeUrl(p.url))}" data-goatcounter-click="project-${esc(p.id)}" data-goatcounter-title="Project: ${esc(p.title)}">
-    <div class="pic">${pic}</div>
-    <div class="body">
-      <div class="kind"><span>${esc(p.kind)}${isNew(p)?'<span class="new">New</span>':''}</span><span>${esc(p.year)}</span></div>
-      <h3>${esc(p.title)}</h3>
-      ${p.subtitle?`<p><strong>${esc(p.subtitle)}</strong></p>`:''}
-      ${sum(p)}
-      ${p.credits?`<div class="credit">${esc(p.credits)}</div>`:''}
-      <span class="go">${T('view')}</span>
-    </div></a>`;
+    <div class="pic">${safeImg(p.image)?img(p.image,p.title):`<div class="ph" style="background:${safeCol(p.color)}">${esc(p.title)}</div>`}</div>
+    <h3>${esc(p.title)}</h3>
+    <p><bdi>${esc(p.kind)}</bdi>${lang==='ar'?'،':','} <bdi>${esc(p.year)}</bdi>${isNew(p)?`<span class="new">${T('new')}</span>`:''}</p>
+    ${[p.summary,p.credits].map(t=>t?`<p>${esc(t)}</p>`:'').join('')}
+    <span class="go">${T('view')}</span></a>`;
 }
-function render(still){
-  const list=all.filter(p=>filter==='All'||groupOf(p)===filter);
-  const fs=list.filter(p=>p.featured&&((p.screens||[]).length||p.layout==='web'));
-  document.getElementById('featured').innerHTML=fs.map(featured).join('');
-  const rest=list.filter(p=>!fs.includes(p)&&groupOf(p)==='UI/UX'),other=list.filter(p=>groupOf(p)!=='UI/UX');
-  document.getElementById('grid').innerHTML=rest.length?rest.map(card).join(''):(fs.length||other.length?'':'<div class="empty">'+T('none')+'</div>');
-  document.getElementById('other').innerHTML=other.length?`<h3>${T('other')}</h3><div class="grid">${other.map(card).join('')}</div>`:'';
+function render(){
+  const list=all.filter(p=>filter==='All'||groupOf(p)===filter),fs=list.filter(big),rest=list.filter(p=>!big(p));
+  let odd=false;const lone=(p,i)=>(odd=p.layout==='half'&&!odd)&&fs[i+1]?.layout!=='half';
+  document.getElementById('projects').innerHTML=fs.map((p,i)=>featured(p,lone(p,i))).join('')+(fs.length&&rest.length?`<h3 class="oh">${T('other')}</h3>`:'')+rest.map(card).join('');
   document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
   try{window.goatcounter&&window.goatcounter.bind_events&&window.goatcounter.bind_events()}catch(e){}
-  window.motion?.scan(still);
+  window.motion?.scan();
 }
-function drawFilters(){const fl=document.getElementById('filters');fl.innerHTML=(window.__groups||[]).map(g=>`<button type="button" data-f="${esc(g)}">${esc(GL(g))}</button>`).join('');document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));}
-function drawUpdated(){const last=window.__last;if(last&&!isNaN(last))document.getElementById('updated').textContent=T('latest')+last.toLocaleDateString(lang==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric'});}
+function drawFilters(){const fl=document.getElementById('filters');fl.setAttribute('aria-label',T('filter'));fl.innerHTML=(window.__groups||[]).map(g=>`<button type="button" data-f="${esc(g)}">${esc(GL(g))}</button>`).join('');document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));}
+function drawUpdated(){const last=window.__last;if(last&&!isNaN(last))document.getElementById('updated').textContent=T('latest')+last.toLocaleDateString(lang==='ar'?'ar-EG-u-nu-latn':'en-GB',{day:'numeric',month:'long',year:'numeric'});}
 const EN={};document.querySelectorAll('[data-i18n]').forEach(e=>EN[e.dataset.i18n]=e.innerHTML);
 function setLang(l){
   lang=l==='ar'?'ar':'en';
   const h=document.documentElement;h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';
-  document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;e.innerHTML=lang==='ar'&&AR.ui[k]!=null?AR.ui[k]:EN[k]});
+  document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;e.innerHTML=lang==='ar'&&AR[k]!=null?AR[k]:EN[k]});
+  document.querySelectorAll('[data-ar]').forEach(e=>{e.dataset.en??=e.alt;e.alt=e.dataset[lang]});
   const b=document.getElementById('lang');b.textContent=lang==='ar'?'EN':'عربي';b.lang=lang==='ar'?'en':'ar';b.setAttribute('aria-label',lang==='ar'?'View the site in English':'عرض الموقع بالعربي');
-  document.title=lang==='ar'?'صالح رماح — مصمم UI/UX':'Saleh Remah — UI/UX';
+  document.title=lang==='ar'?'صالح رماح، مصمم UI/UX':'Saleh Remah, UI/UX designer';
   try{localStorage.setItem('lang',lang)}catch(e){}
-  drawFilters();drawUpdated();if(all.length)render(true);
+  drawFilters();drawUpdated();if(all.length)render();
 }
+document.getElementById('flip').addEventListener('input',e=>{e.target.closest('.flip').style.cssText=`--v:${e.target.value}%;animation:none`});
 document.getElementById('lang').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
 {let l=new URLSearchParams(location.search).get('lang');if(!l){try{l=localStorage.getItem('lang')}catch(e){}}if(l==='ar')setLang('ar');}
 window.motion?.start();
@@ -340,7 +314,7 @@ function setup(){
   window.__last=last;drawUpdated();
   render();
 }
-fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{all=Array.isArray(d)?d:[];setup()}).catch(()=>{document.getElementById('grid').innerHTML='<div class="empty">Projects could not load. See them all on <a href="https://www.behance.net/salehremah">Behance</a>.</div>'});
+fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{all=Array.isArray(d)?d.filter(p=>!p.hidden):[];setup()}).catch(e=>{console.error(e);document.getElementById('projects').innerHTML=`<div class="empty">${T('fail')} <a href="https://www.behance.net/salehremah">Behance</a>.</div>`});
 }
 </script>
 <script data-goatcounter="https://salehremah.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
